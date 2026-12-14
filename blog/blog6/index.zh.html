@@ -115,7 +115,7 @@ a{color:inherit;text-decoration:none}
   border-radius: 4px;
 }
 
-/* ================= 网页内可自由拖动的 YouTube 视频浮动框样式 ================= */
+/* ================= YouTube 视频框：PC端可自由拖动悬浮，移动端嵌入文章正文 ================= */
 .yt-float-box {
   position: fixed;
   right: 24px;
@@ -165,18 +165,21 @@ a{color:inherit;text-decoration:none}
   display: block;
 }
 
-/* 手机端响应式适配：固定死在页面流中，取消拖拽悬浮 */
+/* 手机端响应式适配：嵌入文章正文流中，取消固定悬浮 */
 @media (max-width: 768px) {
   .yt-float-box {
     position: relative !important;
     right: auto !important;
     bottom: auto !important;
+    left: auto !important;
+    top: auto !important;
     width: 100% !important;
-    max-width: 100% !important;
-    height: 420px !important;
-    margin: 20px 0;
-    box-shadow: 0 6px 16px rgba(0,0,0,0.12);
-    border-radius: 12px;
+    max-width: 340px !important;
+    height: auto !important;
+    aspect-ratio: 9 / 16;
+    margin: 18px auto;
+    box-shadow: 0 8px 20px rgba(2,6,23,.12);
+    border-radius: 14px;
   }
   .yt-drag-bar {
     display: none; /* 手机端不需要拖拽把手 */
@@ -248,17 +251,6 @@ h1{margin:10px 0 8px;font-size:28px;letter-spacing:-.02em;line-height:1.2}
     ];
   </script>
 
-  <!-- YouTube 视频可拖动浮动窗口 -->
-  <div class="yt-float-box" id="ytFloatBox">
-    <div class="yt-drag-bar" id="ytDragBar">
-      <span>🎬 工艺视频 (按住可拖拽)</span>
-      <span>⇕</span>
-    </div>
-    <div class="yt-content">
-      <iframe src="https://www.youtube.com/embed/E0K1_3DUbyc" title="YouTube Shorts Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-    </div>
-  </div>
-
   <div class="top">
     <div class="container">
       <div class="row">
@@ -311,6 +303,17 @@ h1{margin:10px 0 8px;font-size:28px;letter-spacing:-.02em;line-height:1.2}
           <p>在现代高端工业阀门、精密模具及关键机械零部件制造中，材料的微观组织稳定性与综合力学性能直接决定了设备在极端工况下的服役寿命。<b>深冷处理</b>（一般指在 <b>-130℃</b> 以下对工件进行处理而使工件的某些性能提高的方法）是指以液氮为制冷剂，在低于 -130℃ 的温度下对工件进行超低温处理的技术。深冷处理能够在<b>不降低工件强度与硬度的情况下，显著提高工件的韧性</b>，从而突破传统热处理工艺的性能瓶颈。</p>
 
           <p>对于深冷处理技术而言，其具体的处理工艺是决定最终强化效果的关键。深冷处理工艺中的核心影响因素主要包括：<b>深冷处理方式、升降温速度、回火前处理或回火后处理、保温时间以及深冷次数</b>等五大维度。</p>
+
+          <!-- YouTube 视频框已挪入文章正文内部（PC端可自由拖拽，移动端嵌入正文） -->
+          <div class="yt-float-box" id="ytFloatBox">
+            <div class="yt-drag-bar" id="ytDragBar">
+              <span>🎬 工艺视频 (按住可拖拽)</span>
+              <span>⇕</span>
+            </div>
+            <div class="yt-content">
+              <iframe src="https://www.youtube.com/embed/E0K1_3DUbyc" title="YouTube Shorts Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+          </div>
 
           <h2>一、 深冷处理的五大关键工艺影响因素</h2>
 
