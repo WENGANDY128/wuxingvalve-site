@@ -1,0 +1,513 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  
+  <title>材料与热处理工艺解析：金属工件深冷处理技术原理、关键工艺参数与性能提升 | 五星阀门</title>
+  <meta name="description" content="深入解析以液氮为制冷剂的金属深冷处理技术（低于-130℃）。全面剖析深冷处理方式（液体法与气体法）、升降温速度、回火前后顺序、保温时间、深冷次数及GCr15钢微观组织演变，助力工业阀门核心部件实现高硬度、高精度与长寿命。" />
+  
+  <meta property="og:title" content="材料与热处理工艺解析：金属工件深冷处理技术原理、关键工艺参数与性能提升" />
+  <meta property="og:description" content="深入解析液氮深冷处理工艺核心影响因素、典型钢种组织演变及六大工程强化作用，赋能高精度工业阀门制造。" />
+  <meta property="og:image" content="1.jpg" />
+  <meta property="og:type" content="article" />
+  
+  <style>
+:root{--bg:#ffffff;--text:#0f172a;--muted:#64748b;--line:#e5e7eb;--card:#ffffff;--primary:#2563eb;--radius:18px;--max:900px;}
+*{box-sizing:border-box}
+body{margin:0;font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;color:var(--text);background:linear-gradient(180deg,#f8fafc 0%,#ffffff 35%);}
+a{color:inherit;text-decoration:none}
+.container{max-width:var(--max);margin:0 auto;padding:0 18px;}
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.86);backdrop-filter:saturate(160%) blur(10px);border-bottom:1px solid var(--line);}
+.top .row{display:flex;align-items:center;gap:12px;padding:12px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:850}
+.brand-logo{height:28px;width:auto;display:block}
+.brand-text{font-weight:850;display:flex;flex-direction:column;line-height:1.1}
+.brand-text .title-main{font-size:16px;color:var(--text)}
+.brand-text .title-sub{font-size:12px;color:var(--muted);font-weight:500;margin-top:2px}
+@media (max-width:520px){.brand-text{display:none}.brand-logo{height:30px}}
+.nav{display:flex;gap:10px;flex-wrap:wrap;margin-left:auto}
+.nav a{padding:8px 10px;border-radius:999px;color:var(--muted);font-weight:700;font-size:14px;}
+.nav a:hover{background:#f1f5f9;color:var(--text)}
+.lang{display:flex;gap:8px;border:1px solid var(--line);border-radius:999px;padding:6px;background:#fff}
+.lang a{padding:7px 10px;border-radius:999px;font-weight:800;font-size:12px;color:var(--muted)}
+.lang a.active{background:var(--primary);color:#fff}
+.hero{padding:22px 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 10px 30px rgba(2,6,23,.08);overflow:hidden}
+
+/* 原有照片轮播图样式保持不变 */
+.slider-container {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  overflow: hidden;
+  background: #0f172a;
+  user-select: none;
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+.slider-wrapper {
+  display: flex;
+  height: 100%;
+  transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  will-change: transform;
+}
+.slide {
+  min-width: 100%;
+  height: 100%;
+  position: relative;
+}
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  cursor: zoom-in;
+  -webkit-user-drag: none;
+}
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(4px);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.3);
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: bold;
+  transition: all 0.2s ease;
+  z-index: 15;
+  user-select: none;
+}
+.slider-btn:hover {
+  background: var(--primary);
+  border-color: transparent;
+  transform: translateY(-50%) scale(1.05);
+}
+.slider-btn.prev { left: 16px; }
+.slider-btn.next { right: 16px; }
+.slider-dots {
+  position: absolute;
+  bottom: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  z-index: 15;
+}
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.4);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.dot.active {
+  background: #fff;
+  width: 22px;
+  border-radius: 4px;
+}
+
+/* ================= 网页内可自由拖动的 YouTube 视频浮动框样式 ================= */
+.yt-float-box {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  width: 260px;
+  height: 462px; /* Shorts 9:16 黄金比例 */
+  background: #000;
+  border-radius: 14px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.35);
+  z-index: 999;
+  overflow: hidden;
+  border: 2px solid rgba(37,99,235,0.5);
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.2s;
+}
+.yt-float-box:hover {
+  box-shadow: 0 20px 45px rgba(37,99,235,0.4);
+}
+.yt-drag-bar {
+  background: rgba(15, 23, 42, 0.88);
+  backdrop-filter: blur(6px);
+  color: #fff;
+  padding: 8px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: grab;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  user-select: none;
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+.yt-drag-bar:active {
+  cursor: grabbing;
+}
+.yt-content {
+  flex: 1;
+  width: 100%;
+  height: 100%;
+  background: #0f172a;
+}
+.yt-content iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+}
+
+/* 手机端响应式适配：固定死在页面流中，取消拖拽悬浮 */
+@media (max-width: 768px) {
+  .yt-float-box {
+    position: relative !important;
+    right: auto !important;
+    bottom: auto !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    height: 420px !important;
+    margin: 20px 0;
+    box-shadow: 0 6px 16px rgba(0,0,0,0.12);
+    border-radius: 12px;
+  }
+  .yt-drag-bar {
+    display: none; /* 手机端不需要拖拽把手 */
+  }
+}
+
+/* 文章正文基本排版 */
+.head {padding:16px 16px 10px}
+.kicker{display:inline-flex;gap:8px;align-items:center;padding:6px 10px;border-radius:999px;background:rgba(37,99,235,.10);color:var(--primary);font-weight:900;font-size:12px;}
+h1{margin:10px 0 8px;font-size:28px;letter-spacing:-.02em;line-height:1.2}
+.meta{color:var(--muted);font-size:13px;display:flex;gap:10px;flex-wrap:wrap}
+.meta span{padding:6px 10px;border:1px dashed var(--line);border-radius:999px;background:#fff}
+.article {padding:0 16px 18px}
+.article h2{margin:24px 0 10px;font-size:18px;color:#0f172a;border-left:4px solid var(--primary);padding-left:10px}
+.article h3{margin:16px 0 8px;font-size:15.5px;color:#1e293b}
+.article p{margin:10px 0;color:#0f172a;line-height:1.78}
+.article ul,.article ol{margin:10px 0 12px 20px;line-height:1.78}
+.article li{margin-bottom:6px}
+.callout{margin:18px 0;padding:14px 16px;border-radius:16px;border:1px solid rgba(37,99,235,.22);background:rgba(37,99,235,.06);line-height:1.75}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:10px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;font-weight:800}
+.btn.primary{background:var(--primary);color:#fff;border-color:transparent}
+.footer{border-top:1px solid var(--line);padding:18px 0 26px;color:var(--muted);font-size:13px;margin-top:30px}
+
+/* 点击图片放大遮罩 */
+.img-overlay {
+  position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(15, 23, 42, 0.9); z-index: 9999;
+  display: flex; align-items: center; justify-content: center;
+  opacity: 0; pointer-events: none; transition: opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: zoom-out;
+}
+.img-overlay.active { opacity: 1; pointer-events: auto; }
+.img-overlay img { max-width: 92%; max-height: 92%; object-fit: contain; border-radius: 8px; box-shadow: 0 10px 40px rgba(0,0,0,0.6); }
+</style>
+
+  <link rel="icon" href="../../assets/favicon.ico">
+</head>
+<body>
+
+  <!-- 照片轮播图配置 -->
+  <script>
+    window.SLIDER_CONFIG = [
+      {
+        filename: "1.jpg", 
+        alt: "Cryogenic Treatment Process with Liquid Nitrogen for Industrial Valve Components", 
+        title: "液氮深冷处理工艺现场 - 低于-130℃超低温环境强化金属核心部件" 
+      },
+      {
+        filename: "2.jpg",
+        alt: "Microstructure Comparison of GCr15 Steel Before and After Cryogenic Treatment",
+        title: "图1：GCr15钢常规热处理试样深冷处理前后微观组织形貌对比（残余奥氏体降至3%以下）"
+      },
+      {
+        filename: "3.jpg",
+        alt: "Precision Machined Valve Stems and Seats Undergoing Cryogenic Stabilization",
+        title: "精密阀杆与密封副零件深冷稳定化处理 - 保障高压工况下的尺寸稳定性"
+      },
+      {
+        filename: "4.jpg",
+        alt: "Gas-Phase Liquid Nitrogen Cryogenic Chamber at -196 Degrees Celsius",
+        title: "气体法深冷处理装备 - 利用液氮汽化潜热实现-196℃均匀温场控制"
+      },
+      {
+        filename: "5.jpg",
+        alt: "High-Performance Cryogenic and High-Pressure Valves by Wuxing Valve",
+        title: "五星阀门特种材质与深冷强化阀门系列 - 严苛执行国际制造与检测标准"
+      }
+    ];
+  </script>
+
+  <!-- YouTube 视频可拖动浮动窗口 -->
+  <div class="yt-float-box" id="ytFloatBox">
+    <div class="yt-drag-bar" id="ytDragBar">
+      <span>🎬 工艺视频 (按住可拖拽)</span>
+      <span>⇕</span>
+    </div>
+    <div class="yt-content">
+      <iframe src="https://www.youtube.com/embed/E0K1_3DUbyc" title="YouTube Shorts Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+    </div>
+  </div>
+
+  <div class="top">
+    <div class="container">
+      <div class="row">
+        <a class="brand" href="../../index.html?lang=zh" aria-label="Wuxing Valve">
+          <img src="../../assets/logo.png" alt="Wuxing Valve" class="brand-logo" onerror="this.style.display='none'">
+          <div class="brand-text">
+            <span class="title-main">Wuxing Valve</span>
+            <span class="title-sub">工业阀门 · 全球供应</span>
+          </div>
+        </a>
+        <div class="nav">
+          <a href="../../index.html?lang=zh">首页</a>
+          <a href="../../index.html?lang=zh#filters">产品</a>
+          <a href="../../index.html?lang=zh#contact">联系我们</a>
+          <a href="../blog.html?lang=zh">新闻</a>
+        </div>
+        <div class="lang">
+          <a class="active" href="index.zh.html?lang=zh">ZH</a>
+          <a class="" href="index.en.html?lang=en">EN</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main class="hero">
+    <div class="container">
+      <div class="card">
+        
+        <!-- 原有照片轮播展示区 -->
+        <div class="slider-container" id="sliderContainer">
+          <div class="slider-wrapper" id="sliderWrapper">
+            <div class="slide"><img src="1.jpg" alt="Cryogenic Treatment Process Showcase" fetchpriority="high"></div>
+          </div>
+          <button class="slider-btn prev" aria-label="Previous">&#10094;</button>
+          <button class="slider-btn next" aria-label="Next">&#10095;</button>
+          <div class="slider-dots" id="sliderDots"></div>
+        </div>
+
+        <div class="head">
+          <span class="kicker">技术前沿 · 材料与热处理工艺解析</span>
+          <h1>深冷处理技术深度解析：核心工艺影响因素、微观组织演变与工程应用</h1>
+          <div class="meta">
+            <span>2026-12-14</span>
+            <span>来源：五星阀门技术部 / 材料工艺研究室</span>
+            <span>标签：深冷处理 / 液氮制冷 / 残余奥氏体 / 尺寸稳定性 / 热处理工艺 / 精密制造</span>
+          </div>
+        </div>
+
+        <article class="article" id="post-content">
+          <p>在现代高端工业阀门、精密模具及关键机械零部件制造中，材料的微观组织稳定性与综合力学性能直接决定了设备在极端工况下的服役寿命。<b>深冷处理</b>（一般指在 <b>-130℃</b> 以下对工件进行处理而使工件的某些性能提高的方法）是指以液氮为制冷剂，在低于 -130℃ 的温度下对工件进行超低温处理的技术。深冷处理能够在<b>不降低工件强度与硬度的情况下，显著提高工件的韧性</b>，从而突破传统热处理工艺的性能瓶颈。</p>
+
+          <p>对于深冷处理技术而言，其具体的处理工艺是决定最终强化效果的关键。深冷处理工艺中的核心影响因素主要包括：<b>深冷处理方式、升降温速度、回火前处理或回火后处理、保温时间以及深冷次数</b>等五大维度。</p>
+
+          <h2>一、 深冷处理的五大关键工艺影响因素</h2>
+
+          <h3>1. 深冷处理方式：液体法与气体法</h3>
+          <p>根据制冷介质与工件接触形式的不同，深冷处理方法主要分为<b>液体法</b>和<b>气体法</b>两种：</p>
+          <ul>
+            <li><b>液体法：</b> 将工件直接放入液氮中，处理温度为 <b>-150℃</b>。该方法的缺点是热冲击性大，在温度剧变下有时甚至会造成工件开裂。</li>
+            <li><b>气体法：</b> 通过液氮的汽化潜热和低温氮气吸热来制冷，处理温度可达 <b>-196℃</b>。气体法控温更加平稳均匀，热冲击小，整体处理效果较好。</li>
+          </ul>
+
+          <h3>2. 升降温速度控制：缓冷防裂与快速冲击的工艺路线</h3>
+          <p>业界对深冷的升、降温速度主要有两种学术观点与典型工艺路线：</p>
+          <ul>
+            <li><b>控制升降温速度（防应力变形与开裂）：</b> 一种观点认为深冷的升降温速度不能太快，即不赞成将工件直接浸入液氮中，因为激冷将导致工件内部的应力增大，极易造成工件的变形或开裂。例如日本的<b>“深冷急热法”</b>：工件淬火后不马上进行冷处理，而是先放入水浴，再放入处理槽中在 <b>-80℃ 或 -180℃</b> 下进行冷处理，保温一段时间后立即放入 <b>60℃ 热水浴</b>中，使试样快速回温以减小内应力，随后再选用不同温度回火 <b>1h</b>。</li>
+            <li><b>快速冷却或升温（促相变与提寿命）：</b> 另一种观点则认为应快速冷却或升温，这样会使奥氏体更易转变为马氏体，且直浸冷却速率实际上比油淬慢，不易引起材料的变形或开裂。例如前苏联的<b>“冲击法”</b>：将被处理的工件直接快速地放入液氮中，深冷到所需的温度后保温 <b>5~30min</b>，然后取出放在室温下，待其恢复到室温后，再在 <b>200~500℃</b> 的油中回火 <b>1h</b>。实践表明，该方法明显地提高了高速钢刀具的使用寿命。</li>
+          </ul>
+
+          <h3>3. 处理时机选择：回火前深冷与回火后深冷</h3>
+          <p>按与回火工艺的先后顺序，深冷处理可分为<b>回火后深冷处理</b>与<b>回火前深冷处理</b>。研究表明：<b>回火前深冷</b>能较大地提高工件的可加工性，而<b>回火后深冷</b>能大幅度提高工件的力学性能。在模具应用中，对于受冲击载荷较大、易弯曲的模具，应进行回火后深冷；而对于要求硬度高、动载荷较大的模具，则应进行回火前深冷。回火后深冷能使硬度较低的奥氏体转变为较硬的、更稳定的、耐磨性和耐热性更高的马氏体。</p>
+          <p>不同钢种对回火前、后深冷处理的响应存在显著差异：</p>
+          <ul>
+            <li><b>20钢：</b> 采用回火后深冷处理对其硬度、强度提高不明显，这是因为中低碳钢淬火后残留奥氏体的数量较少，且回火后会形成残留奥氏体稳定相。</li>
+            <li><b>回火后深冷表现（T8钢、3Cr2W8V钢、9SiCr钢）：</b> 对于这三种钢材，采用回火后深冷处理均能显著提高强度，但冲击韧度会有所下降。</li>
+            <li><b>回火前深冷表现：</b> 采用回火前深冷处理时，<b>118钢（及T8类工具钢）</b>的硬度、韧性保持不变而抗弯强度提高；<b>3Cr2W8V钢</b>的硬度、强度、韧性均得到全面提高；<b>9SiCr钢</b>的硬度提高不明显，但冲击韧度提高近两倍。</li>
+          </ul>
+
+          <h3>4. 深冷处理的时间设定</h3>
+          <p>深冷处理时间的长短，主要应综合考虑被处理工件的<b>导热性、体积、冷透所需的时间以及残留奥氏体的转化稳定情况</b>等因素，而不必过分考虑奥氏体向马氏体的瞬时转变速度。</p>
+          <p>众多学者认为，深冷处理时间长的要比短的效果好，因为长时间深冷可以使钢中的残留奥氏体充分地转变，并更有利于微细碳化物粒子的形核与形成；当相变与析出转变完成后，材料的硬度便不会再有明显的变化。由于工件尺寸越小，完成转变所需的时间越短，因此在当前工程实践中，深冷处理时间一般取 <b>24h 以上</b>，部分高标准生产单位甚至取 <b>48h 以上</b>。</p>
+
+          <h3>5. 深冷处理的次数控制</h3>
+          <p>工程上一般认为经<b>二次深冷处理</b>效果最佳，例如前苏联采用的<b>“热循环稳定处理法”</b>。经二次深冷处理可以最大限度地改善材料的力学性能，重复并强化第一次的组织变化——即<b>细小碳化物的析出、马氏体针（片）的细化以及残留奥氏体向马氏体的转变</b>。经二次深冷处理后，材料的内部组织将趋于稳定，不再发生明显变化。虽然材料不同，所需的深冷处理温度也不同，材料硬度的增幅也各有差异，但有一点可以肯定：<b>深冷处理绝不会降低材料的原有硬度</b>。</p>
+
+          <h2>二、 典型钢种（GCr15钢）微观组织演变与性能权衡</h2>
+          <p>以轴承与精密耐磨件常用的 <b>GCr15钢</b> 为例，其在常规热处理后会存在较多的残留奥氏体；当淬火温度高、回火温度低时，残留奥氏体含量更多，约达 <b>15% 左右</b>。</p>
+          <p>经过深冷处理后，由于在马氏体转变终了点（<b>Mf 点</b>）以下，残留奥氏体会进一步向马氏体转化，可使残留奥氏体含量大幅下降到 <b>3% 以下</b>。与此同时，由于深冷过程中马氏体晶格受到收缩应力作用，显著增强了碳原子的析出驱动力，从而在马氏体基体上弥散析出<b>超细碳化物</b>（参考顶部轮播图2：GCr15钢常规热处理试样深冷处理前后组织形貌对比）。</p>
+          <p>深冷处理后的微观组织演变直接带来了以下三方面核心性能的跃升，同时也伴随着特定的韧性权衡：</p>
+          <ul>
+            <li><b>尺寸稳定性提高：</b> 残留奥氏体的大幅减少，消除了服役过程中因残奥自发转变引发的体积膨胀与微变形，显著提高了工件的长期尺寸稳定性。</li>
+            <li><b>硬度显著提升：</b> 高硬度马氏体相比例的增加，直接提高了工件的整体与表面硬度。</li>
+            <li><b>耐磨性大幅增强：</b> 马氏体基体的强化以及基体上超细碳化物粒子的弥散析出，共同赋予了工件卓越的抗磨损能力。</li>
+            <li><b>冲击吸收功变化（工艺权衡）：</b> 需要注意的是，由于深冷处理后起缓冲作用的残留奥氏体含量显著减少，工件的<b>冲击吸收功将会有一定的下降</b>，因此在实际工程应用中需结合具体服役载荷匹配回火工艺。</li>
+          </ul>
+
+          <h2>三、 深冷处理的六大核心工程作用总结</h2>
+          <p>综合理论研究与工业应用实践，金属工件经科学规范的深冷处理后，能够实现以下六大核心性能强化作用：</p>
+          <ol>
+            <li><b>提升工件的硬度及强度：</b> 促使残余奥氏体向高强度马氏体充分转变，增强材料承载能力。</li>
+            <li><b>保证工件的尺寸精度：</b> 稳定金相组织，防止高精度阀门密封副及精密零部件在长期使用中发生尺寸畸变。</li>
+            <li><b>提高工件的耐磨性：</b> 马氏体细化与超细碳化物析出双重强化，大幅延长摩擦副服役寿命。</li>
+            <li><b>提高工件的冲击韧性：</b> 在科学匹配回火工艺的前提下，细化晶粒与碳化物分布，优化强韧性配合。</li>
+            <li><b>改善工件内应力分布，提高疲劳强度：</b> 消除或均化淬火残余拉应力，抑制疲劳裂纹萌生与扩展。</li>
+            <li><b>提高工件的耐腐蚀性能：</b> 组织致密化与成分偏析改善，增强金属表面在恶劣工业介质中的抗蚀能力。</li>
+          </ol>
+
+          <div class="callout">
+            <b>五星阀门材料与低温工艺技术支持：</b> 针对超低温（-196℃ 液氮深冷工况）阀门、高压耐磨节流元件及高尺寸稳定性精密阀芯部件，五星阀门严格把控材料选型、深冷处理工艺参数及深冷密封性能检测。欢迎联系五星阀门技术团队获取定制化工业阀门解决方案。
+            <div class="btnrow">
+              <a class="btn primary" href="../../index.html?lang=zh#contact">联系五星阀门技术团队</a>
+              <a class="btn" href="../blog.html?lang=zh">返回新闻列表</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="footer">
+        © 五星阀门 Wuxing Valve · <a href="../blog.html?lang=zh">返回新闻列表</a>
+      </div>
+    </div>
+  </main>
+
+  <script>
+  document.addEventListener('DOMContentLoaded', () => {
+    // 1. 照片轮播图脚本
+    const wrapper = document.getElementById('sliderWrapper');
+    const dotsContainer = document.getElementById('sliderDots');
+    const prevBtn = document.querySelector('.slider-btn.prev');
+    const nextBtn = document.querySelector('.slider-btn.next');
+    
+    const config = window.SLIDER_CONFIG || [];
+    if (config.length > 0) {
+      wrapper.innerHTML = config.map((img, index) => {
+        const priorityAttr = index === 0 ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"';
+        return `
+          <div class="slide">
+            <img src="${img.filename}" alt="${img.alt}" title="${img.title}" ${priorityAttr} onerror="this.style.background='#1e293b'">
+          </div>
+        `;
+      }).join('');
+
+      dotsContainer.innerHTML = ''; 
+      config.forEach((_, index) => {
+        const dot = document.createElement('span');
+        dot.classList.add('dot');
+        if (index === 0) dot.classList.add('active');
+        dot.addEventListener('click', () => {
+          currentIndex = index;
+          updateSlider();
+          startAutoPlay();
+        });
+        dotsContainer.appendChild(dot);
+      });
+
+      const slides = document.querySelectorAll('.slide');
+      const dots = document.querySelectorAll('.dot');
+      let currentIndex = 0;
+      let timer = null;
+      const duration = 4000;
+
+      function updateSlider() {
+        wrapper.style.transform = `translateX(-${currentIndex * 100}%)`;
+        dots.forEach((dot, i) => {
+          dot.classList.toggle('active', i === currentIndex);
+        });
+      }
+
+      function nextSlide() {
+        currentIndex = (currentIndex + 1) % slides.length;
+        updateSlider();
+      }
+
+      function prevSlide() {
+        currentIndex = (currentIndex - 1 + slides.length) % slides.length;
+        updateSlider();
+      }
+
+      function startAutoPlay() {
+        stopAutoPlay();
+        timer = setInterval(nextSlide, duration);
+      }
+
+      function stopAutoPlay() {
+        if (timer) clearInterval(timer);
+      }
+
+      nextBtn.addEventListener('click', () => { nextSlide(); startAutoPlay(); });
+      prevBtn.addEventListener('click', () => { prevSlide(); startAutoPlay(); });
+      startAutoPlay();
+    }
+
+    // 2. 照片点击放大逻辑
+    wrapper.addEventListener('click', (e) => {
+      if (e.target.tagName === 'IMG') {
+        let overlay = document.getElementById('globalImgOverlay');
+        if (!overlay) {
+          overlay = document.createElement('div');
+          overlay.id = 'globalImgOverlay';
+          overlay.className = 'img-overlay';
+          overlay.innerHTML = '<img src="" alt="Zoomed View">';
+          overlay.addEventListener('click', () => overlay.classList.remove('active'));
+          document.body.appendChild(overlay);
+        }
+        overlay.querySelector('img').src = e.target.src;
+        overlay.classList.add('active');
+      }
+    });
+
+    // 3. YouTube 视频框网页内自由拖拽交互逻辑（仅限 PC 端生效）
+    const ytBox = document.getElementById('ytFloatBox');
+    const ytBar = document.getElementById('ytDragBar');
+    let isYtDragging = false;
+    let startX, startY, initialLeft, initialTop;
+
+    if (ytBar && ytBox) {
+      ytBar.addEventListener('mousedown', (e) => {
+        if (window.innerWidth <= 768) return; // 手机端禁用拖拽
+        isYtDragging = true;
+        startX = e.clientX;
+        startY = e.clientY;
+        const rect = ytBox.getBoundingClientRect();
+        initialLeft = rect.left;
+        initialTop = rect.top;
+
+        ytBox.style.right = 'auto';
+        ytBox.style.bottom = 'auto';
+        ytBox.style.left = initialLeft + 'px';
+        ytBox.style.top = initialTop + 'px';
+
+        document.addEventListener('mousemove', onYtDrag);
+        document.addEventListener('mouseup', stopYtDrag);
+      });
+    }
+
+    function onYtDrag(e) {
+      if (!isYtDragging) return;
+      const dx = e.clientX - startX;
+      const dy = e.clientY - startY;
+      ytBox.style.left = (initialLeft + dx) + 'px';
+      ytBox.style.top = (initialTop + dy) + 'px';
+    }
+
+    function stopYtDrag() {
+      isYtDragging = false;
+      document.removeEventListener('mousemove', onYtDrag);
+      document.removeEventListener('mouseup', stopYtDrag);
+    }
+  });
+  </script>
+</body>
+</html>
