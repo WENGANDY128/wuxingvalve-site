@@ -1,0 +1,516 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  
+  <title>Metallurgy & Heat Treatment: Deep Cryogenic Treatment (DCT) Principles, Process Parameters & Performance | Wuxing Valve</title>
+  <meta name="description" content="In-depth technical analysis of Deep Cryogenic Treatment (DCT) below -130°C using liquid nitrogen. Covers liquid vs. gas-phase methods, cooling/heating rates, pre- vs. post-tempering sequences, soaking time, cycling, and microstructural evolution of AISI 52100 (GCr15) and industrial valve alloys." />
+  
+  <meta property="og:title" content="Metallurgy & Heat Treatment: Deep Cryogenic Treatment (DCT) Principles & Engineering Applications" />
+  <meta property="og:description" content="Comprehensive guide to liquid nitrogen cryogenic processing parameters, retained austenite transformation, and mechanical enhancement for high-precision industrial valves." />
+  <meta property="og:image" content="1.jpg" />
+  <meta property="og:type" content="article" />
+  
+  <style>
+:root{--bg:#ffffff;--text:#0f172a;--muted:#64748b;--line:#e5e7eb;--card:#ffffff;--primary:#2563eb;--radius:18px;--max:900px;}
+*{box-sizing:border-box}
+body{margin:0;font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;color:var(--text);background:linear-gradient(180deg,#f8fafc 0%,#ffffff 35%);}
+a{color:inherit;text-decoration:none}
+.container{max-width:var(--max);margin:0 auto;padding:0 18px;}
+.top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.86);backdrop-filter:saturate(160%) blur(10px);border-bottom:1px solid var(--line);}
+.top .row{display:flex;align-items:center;gap:12px;padding:12px 0;flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:850}
+.brand-logo{height:28px;width:auto;display:block}
+.brand-text{font-weight:850;display:flex;flex-direction:column;line-height:1.1}
+.brand-text .title-main{font-size:16px;color:var(--text)}
+.brand-text .title-sub{font-size:12px;color:var(--muted);font-weight:500;margin-top:2px}
+@media (max-width:520px){.brand-text{display:none}.brand-logo{height:30px}}
+.nav{display:flex;gap:10px;flex-wrap:wrap;margin-left:auto}
+.nav a{padding:8px 10px;border-radius:999px;color:var(--muted);font-weight:700;font-size:14px;}
+.nav a:hover{background:#f1f5f9;color:var(--text)}
+.lang{display:flex;gap:8px;border:1px solid var(--line);border-radius:999px;padding:6px;background:#fff}
+.lang a{padding:7px 10px;border-radius:999px;font-weight:800;font-size:12px;color:var(--muted)}
+.lang a.active{background:var(--primary);color:#fff}
+.hero{padding:22px 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 10px 30px rgba(2,6,23,.08);overflow:hidden}
+
+/* Image Slider Styles */
+.slider-container {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 2 / 1;
+  overflow: hidden;
+  background: #0f172a;
+  user-select: none;
+  border-radius: var(--radius) var(--radius) 0 0;
+}
+.slider-wrapper {
+  display: flex;
+  height: 100%;
+  transition: transform 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+  will-change: transform;
+}
+.slide {
+  min-width: 100%;
+  height: 100%;
+  position: relative;
+}
+.slide img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  cursor: zoom-in;
+  -webkit-user-drag: none;
+}
+.slider-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  background: rgba(255, 255, 255, 0.35);
+  backdrop-filter: blur(4px);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.3);
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  font-weight: bold;
+  transition: all 0.2s ease;
+  z-index: 15;
+  user-select: none;
+}
+.slider-btn:hover {
+  background: var(--primary);
+  border-color: transparent;
+  transform: translateY(-50%) scale(1.05);
+}
+.slider-btn.prev { left: 16px; }
+.slider-btn.next { right: 16px; }
+.slider-dots {
+  position: absolute;
+  bottom: 14px;
+  left: 50%;
+  transform: translateX(-50%);
+  display: flex;
+  gap: 8px;
+  z-index: 15;
+}
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.4);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+.dot.active {
+  background: #fff;
+  width: 22px;
+  border-radius: 4px;
+}
+
+/* ================= YouTube Video Box: Draggable Floating on Desktop, Inline on Mobile ================= */
+.yt-float-box {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  width: 260px;
+  height: 462px; /* Shorts 9:16 Aspect Ratio */
+  background: #000;
+  border-radius: 14px;
+  box-shadow: 0 15px 35px rgba(0,0,0,0.35);
+  z-index: 999;
+  overflow: hidden;
+  border: 2px solid rgba(37,99,235,0.5);
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.2s;
+}
+.yt-float-box:hover {
+  box-shadow: 0 20px 45px rgba(37,99,235,0.4);
+}
+.yt-drag-bar {
+  background: rgba(15, 23, 42, 0.88);
+  backdrop-filter: blur(6px);
+  color: #fff;
+  padding: 8px 12px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: grab;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  user-select: none;
+  border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+.yt-drag-bar:active {
+  cursor: grabbing;
+}
+.yt-content {
+  flex: 1;
+  width: 100%;
+  height: 100%;
+  background: #0f172a;
+}
+.yt-content iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+  display: block;
+}
+
+/* Mobile Responsive: Embedded inside article body flow */
+@media (max-width: 768px) {
+  .yt-float-box {
+    position: relative !important;
+    right: auto !important;
+    bottom: auto !important;
+    left: auto !important;
+    top: auto !important;
+    width: 100% !important;
+    max-width: 340px !important;
+    height: auto !important;
+    aspect-ratio: 9 / 16;
+    margin: 18px auto;
+    box-shadow: 0 8px 20px rgba(2,6,23,.12);
+    border-radius: 14px;
+  }
+  .yt-drag-bar {
+    display: none;
+  }
+}
+
+/* Article Typography */
+.head {padding:16px 16px 10px}
+.kicker{display:inline-flex;gap:8px;align-items:center;padding:6px 10px;border-radius:999px;background:rgba(37,99,235,.10);color:var(--primary);font-weight:900;font-size:12px;}
+h1{margin:10px 0 8px;font-size:26px;letter-spacing:-.02em;line-height:1.25}
+.meta{color:var(--muted);font-size:13px;display:flex;gap:10px;flex-wrap:wrap}
+.meta span{padding:6px 10px;border:1px dashed var(--line);border-radius:999px;background:#fff}
+.article {padding:0 16px 18px}
+.article h2{margin:24px 0 10px;font-size:18px;color:#0f172a;border-left:4px solid var(--primary);padding-left:10px}
+.article h3{margin:16px 0 8px;font-size:15.5px;color:#1e293b}
+.article p{margin:10px 0;color:#0f172a;line-height:1.75}
+.article ul,.article ol{margin:10px 0 12px 20px;line-height:1.75}
+.article li{margin-bottom:6px}
+.callout{margin:18px 0;padding:14px 16px;border-radius:16px;border:1px solid rgba(37,99,235,.22);background:rgba(37,99,235,.06);line-height:1.72}
+.btnrow{display:flex;gap:10px;flex-wrap:wrap;margin-top:10px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:10px 14px;border-radius:999px;border:1px solid var(--line);background:#fff;font-weight:800}
+.btn.primary{background:var(--primary);color:#fff;border-color:transparent}
+.footer{border-top:1px solid var(--line);padding:18px 0 26px;color:var(--muted);font-size:13px;margin-top:30px}
+
+/* Fullscreen Image Lightbox */
+.img-overlay {
+  position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+  background: rgba(15, 23, 42, 0.9); z-index: 9999;
+  display: flex; align-items: center; justify-content: center;
+  opacity: 0; pointer-events: none; transition: opacity 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  cursor: zoom-out;
+}
+.img-overlay.active { opacity: 1; pointer-events: auto; }
+.img-overlay img { max-width: 92%; max-height: 92%; object-fit: contain; border-radius: 8px; box-shadow: 0 10px 40px rgba(0,0,0,0.6); }
+</style>
+
+  <link rel="icon" href="../../assets/favicon.ico">
+</head>
+<body>
+
+  <!-- Image Slider Configuration -->
+  <script>
+    window.SLIDER_CONFIG = [
+      {
+        filename: "1.jpg", 
+        alt: "Liquid Nitrogen Deep Cryogenic Treatment Process for Industrial Valve Components", 
+        title: "Liquid Nitrogen Cryogenic Processing - Sub-Zero Stabilization Below -130°C for Critical Valve Components" 
+      },
+      {
+        filename: "2.jpg",
+        alt: "Microstructural Comparison of AISI 52100 (GCr15) Bearing Steel Before and After Cryogenic Treatment",
+        title: "Fig. 1: Microstructural Evolution of Conventionally Heat-Treated AISI 52100 (GCr15) Steel Before & After DCT (Retained Austenite Reduced Below 3%)"
+      },
+      {
+        filename: "3.jpg",
+        alt: "Precision Machined Valve Stems and Sealing Trim Undergoing Cryogenic Dimensional Stabilization",
+        title: "Cryogenic Dimensional Stabilization of Precision Valve Stems & Trim - Ensuring Zero Distortion Under High-Pressure Service"
+      },
+      {
+        filename: "4.jpg",
+        alt: "Gas-Phase Liquid Nitrogen Cryogenic Chamber Operating at -196°C",
+        title: "Gas-Phase Cryogenic Processing Chamber - Utilizing Latent Heat of Vaporization for Uniform -196°C Cooling"
+      },
+      {
+        filename: "5.jpg",
+        alt: "High-Performance Cryogenic and Severe-Service Industrial Valves by Wuxing Valve",
+        title: "Wuxing Valve Cryogenic & Severe-Service Valve Series - Manufactured to Strict ASTM / ASME / API Standards"
+      }
+    ];
+  </script>
+
+  <div class="top">
+    <div class="container">
+      <div class="row">
+        <a class="brand" href="../../index.html?lang=en" aria-label="Wuxing Valve">
+          <img src="../../assets/logo.png" alt="Wuxing Valve" class="brand-logo" onerror="this.style.display='none'">
+          <div class="brand-text">
+            <span class="title-main">Wuxing Valve</span>
+            <span class="title-sub">Industrial Valves · Global Supply</span>
+          </div>
+        </a>
+        <div class="nav">
+          <a href="../../index.html?lang=en">Home</a>
+          <a href="../../index.html?lang=en#filters">Products</a>
+          <a href="../../index.html?lang=en#contact">Contact</a>
+          <a href="../blog.html?lang=en">News</a>
+        </div>
+        <div class="lang">
+          <a class="" href="index.zh.html?lang=zh">ZH</a>
+          <a class="active" href="index.en.html?lang=en">EN</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main class="hero">
+    <div class="container">
+      <div class="card">
+        
+        <!-- Image Carousel Showcase -->
+        <div class="slider-container" id="sliderContainer">
+          <div class="slider-wrapper" id="sliderWrapper">
+            <div class="slide"><img src="1.jpg" alt="Cryogenic Treatment Process Showcase" fetchpriority="high"></div>
+          </div>
+          <button class="slider-btn prev" aria-label="Previous">&#10094;</button>
+          <button class="slider-btn next" aria-label="Next">&#10095;</button>
+          <div class="slider-dots" id="sliderDots"></div>
+        </div>
+
+        <div class="head">
+          <span class="kicker">Technical Insights · Metallurgy &amp; Thermal Processing</span>
+          <h1>Deep Cryogenic Treatment (DCT): Core Process Parameters, Microstructural Evolution &amp; Engineering Applications</h1>
+          <div class="meta">
+            <span>2026-12-14</span>
+            <span>Source: Wuxing Valve R&amp;D / Metallurgical Engineering Dept.</span>
+            <span>Tags: Cryogenic Treatment / Liquid Nitrogen / Retained Austenite / Dimensional Stability / AISI 52100 / Valve Trim</span>
+          </div>
+        </div>
+
+        <article class="article" id="post-content">
+          <p>In the manufacturing of severe-service industrial valves, precision tooling, and high-load mechanical components, microstructural stability and balanced mechanical properties directly dictate service life under extreme operating conditions. <b>Deep Cryogenic Treatment (DCT)</b>—defined as sub-zero thermal processing conducted at temperatures below <b>-130°C (-202°F)</b> using liquid nitrogen ($LN_2$) as the refrigerant—enhances component performance without sacrificing base strength or hardness. By significantly improving fracture toughness alongside wear resistance, DCT overcomes the inherent metallurgical limitations of conventional quench-and-temper cycles.</p>
+
+          <p>For industrial valve trim, stems, seats, and critical alloys (ranging from martensitic tool/bearing steels to cryogenic austenitic and duplex stainless grades such as <b>ASTM A182 F304, F316, and Duplex 2205 / UNS S32205</b>), process execution is the decisive factor governing metallurgical outcomes. The five primary variables controlling DCT performance are: <b>cooling medium/method, cooling and heating rates, sequence relative to tempering, soaking duration, and cryogenic cycling frequency</b>.</p>
+
+          <!-- YouTube Video Box: Embedded in article flow on mobile, draggable floating on desktop -->
+          <div class="yt-float-box" id="ytFloatBox">
+            <div class="yt-drag-bar" id="ytDragBar">
+              <span>🎬 Process Video (Drag to Move)</span>
+              <span>⇕</span>
+            </div>
+            <div class="yt-content">
+              <iframe src="https://www.youtube.com/embed/E0K1_3DUbyc" title="YouTube Shorts Video" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+          </div>
+
+          <h2>1. Five Critical Process Variables in Deep Cryogenic Treatment</h2>
+
+          <h3>1.1 Processing Method: Liquid Immersion vs. Gas-Phase Cooling</h3>
+          <p>Depending on the heat-transfer medium contacting the workpiece, cryogenic processing is categorized into two industrial methods:</p>
+          <ul>
+            <li><b>Liquid Immersion Method:</b> Workpieces are submerged directly into liquid nitrogen at approximately <b>-150°C (-238°F)</b>. Its primary drawback is severe thermal shock, which creates steep thermal gradients and can induce micro-cracking or distortion in complex geometries.</li>
+            <li><b>Gas-Phase (Vapor) Method:</b> Refrigeration is achieved by utilizing the latent heat of vaporization of liquid nitrogen and cold nitrogen gas convection, reaching temperatures down to <b>-196°C (-321°F)</b>. Gas-phase processing provides uniform temperature distribution, minimizes thermal shock, and delivers superior metallurgical consistency.</li>
+          </ul>
+
+          <h3>1.2 Cooling and Heating Rates: Controlled Ramp vs. Thermal Shock</h3>
+          <p>Metallurgical research presents two distinct technical approaches regarding cooling and warming rates:</p>
+          <ul>
+            <li><b>Controlled Slow Cooling/Heating (Stress &amp; Distortion Mitigation):</b> One school of thought advises against direct liquid immersion, as rapid chilling elevates internal residual stresses and risks warping or cracking. A prime example is the Japanese <b>"Cryogenic-Rapid Heating Process"</b>: after quenching, parts are first stabilized in a water bath, transferred to a cryogenic chamber at <b>-80°C or -180°C</b> for soaking, and then immediately immersed in a <b>60°C (140°F) hot water bath</b> to rapidly equalize temperature and relieve internal stress, followed by tempering for <b>1 hour</b> at target temperatures.</li>
+            <li><b>Rapid Cooling/Warming (Maximizing Phase Transformation):</b> Conversely, another approach advocates rapid cooling, noting that it promotes more complete austenite-to-martensite transformation while its actual cooling rate remains lower than oil quenching—thus avoiding severe quench cracking. For example, the former Soviet <b>"Thermal Shock Method"</b> plunges workpieces directly into liquid nitrogen, holds them at the target sub-zero temperature for <b>5–30 minutes</b>, warms them back to ambient room temperature in air, and tempers them in oil at <b>200–500°C for 1 hour</b>. This protocol has demonstrated substantial service-life gains in high-speed steel (HSS) cutting tools.</li>
+          </ul>
+
+          <h3>1.3 Process Sequence: Pre-Tempering vs. Post-Tempering DCT</h3>
+          <p>Based on where cryogenic treatment sits relative to tempering, DCT is divided into <b>pre-tempering</b> and <b>post-tempering</b> routes. Empirical studies demonstrate that <b>pre-tempering DCT significantly enhances machinability</b>, whereas <b>post-tempering DCT substantially elevates final mechanical properties</b>. In tooling engineering, dies subjected to high impact loads and bending stresses benefit from post-tempering DCT, while dies requiring peak hardness under heavy dynamic loads require pre-tempering DCT. Post-tempering DCT converts soft, unstable retained austenite into harder, thermally stable martensite with superior wear and heat resistance.</p>
+          <p>Different steel grades exhibit distinct metallurgical responses depending on the tempering sequence (referenced with international AISI / DIN equivalents):</p>
+          <ul>
+            <li><b>AISI 1020 (GB 20 Low-Carbon Steel):</b> Post-tempering DCT yields negligible gains in hardness or tensile strength because low-to-medium carbon steels retain minimal austenite after quenching, and tempering stabilizes the remaining austenite phase.</li>
+            <li><b>Post-Tempering DCT Response — AISI W1 (T8), AISI H21 / DIN 1.2581 (3Cr2W8V), and DIN 1.2108 / 90CrSi5 (9SiCr):</b> Across all three tool steel grades, post-tempering DCT markedly increases tensile and yield strength, though accompanied by a reduction in Charpy impact toughness.</li>
+            <li><b>Pre-Tempering DCT Response:</b> When DCT is applied prior to tempering, <b>AISI W1 / 118-grade carbon tool steels</b> maintain baseline hardness and toughness while achieving higher flexural (bending) strength; <b>AISI H21 (3Cr2W8V)</b> hot-work steel achieves simultaneous improvements in hardness, strength, and toughness; and <b>DIN 1.2108 (9SiCr)</b> alloy tool steel shows modest hardness gain but nearly doubles its impact toughness.</li>
+          </ul>
+
+          <h3>1.4 Soaking Duration</h3>
+          <p>Cryogenic soaking duration should be determined primarily by the workpiece's <b>thermal conductivity, cross-sectional volume, core-chilling time, and the stabilization kinetics of retained austenite</b>, rather than the instantaneous shear velocity of martensitic transformation.</p>
+          <p>Consensus among metallurgists indicates that extended soaking outperforms short holding cycles. Prolonged exposure ensures complete conversion of retained austenite and promotes uniform nucleation of ultra-fine carbide precipitates; once phase transformation and carbide precipitation reach saturation, bulk hardness plateaus. Because smaller cross-sections achieve thermal equilibrium faster, industrial protocols typically specify a soaking duration of <b>at least 24 hours</b>, with high-precision aerospace and valve manufacturers extending cycles to <b>48 hours or more</b>.</p>
+
+          <h3>1.5 Cryogenic Cycling Frequency</h3>
+          <p>In engineering practice, <b>double cryogenic cycling (two cycles)</b> is widely recognized as optimal—exemplified by the former Soviet <b>"Thermal Cycling Stabilization Process."</b> A second cryogenic cycle maximizes mechanical enhancement by repeating and reinforcing the primary microstructural mechanisms: <b>precipitation of fine carbides, refinement of martensite laths/plates, and conversion of residual retained austenite into martensite</b>. Beyond the second cycle, the microstructure reaches thermodynamic stability with no further structural evolution. While optimal cryogenic temperatures and hardness gains vary by alloy chemistry, one principle remains universal: <b>cryogenic treatment never reduces a material's baseline hardness</b>.</p>
+
+          <h2>2. Microstructural Evolution &amp; Property Trade-Offs in AISI 52100 (GCr15) Steel</h2>
+          <p>Taking high-carbon chromium bearing steel <b>AISI 52100 / DIN 1.3505 (100Cr6, designated GCr15 in GB standards)</b> as a benchmark, conventional quenching and low-temperature tempering typically leave substantial retained austenite—reaching approximately <b>15% by volume</b> when austenitizing temperatures are high and tempering temperatures are low.</p>
+          <p>When cooled below the <b>Martensite Finish Temperature ($M_f$)</b> during DCT, this unstable retained austenite transforms into martensite, reducing retained austenite content to <b>below 3%</b>. Simultaneously, lattice contraction stresses in the martensitic matrix increase the thermodynamic driving force for carbon diffusion, triggering the uniform precipitation of <b>ultra-fine η-carbides</b> throughout the martensite matrix (see <b>Fig. 1</b> in the top carousel comparing conventional vs. cryogenically treated AISI 52100 microstructures).</p>
+          <p>These microstructural refinements drive three primary performance upgrades alongside one critical engineering trade-off:</p>
+          <ul>
+            <li><b>Enhanced Dimensional Stability:</b> Eliminating unstable retained austenite prevents spontaneous volumetric expansion and micro-distortion during long-term service, safeguarding tight tolerances in precision valve seats and stems.</li>
+            <li><b>Higher Surface &amp; Bulk Hardness:</b> Increasing the volume fraction of high-hardness martensite directly elevates overall material hardness.</li>
+            <li><b>Superior Abrasive &amp; Adhesive Wear Resistance:</b> The combination of a refined martensitic matrix and densely dispersed ultra-fine carbides dramatically extends wear life under high-cycle friction.</li>
+            <li><b>Impact Energy Trade-Off:</b> Because ductile retained austenite acts as a micro-buffer against crack propagation, its reduction lowers <b>Charpy impact energy</b> to some extent—requiring engineers to pair DCT with tailored tempering parameters based on service shock loads.</li>
+          </ul>
+
+          <h2>3. Six Core Engineering Benefits of Deep Cryogenic Treatment</h2>
+          <p>Synthesizing metallurgical research and industrial validation, properly engineered DCT delivers six core functional improvements across metallic components:</p>
+          <ol>
+            <li><b>Increased Hardness &amp; Yield/Tensile Strength:</b> Drives full transformation of retained austenite into high-strength martensite for superior load-bearing capacity.</li>
+            <li><b>Guaranteed Dimensional Precision:</b> Stabilizes phase structure to prevent long-term dimensional drift in precision valve sealing interfaces and tight-tolerance assemblies.</li>
+            <li><b>Enhanced Wear Resistance:</b> Dual strengthening via martensite refinement and ultra-fine carbide dispersion significantly extends tribological service life.</li>
+            <li><b>Optimized Fracture &amp; Impact Toughness:</b> When paired with proper tempering sequences, grain and carbide refinement balances high hardness with structural toughness.</li>
+            <li><b>Improved Residual Stress Distribution &amp; Fatigue Strength:</b> Relieves and homogenizes detrimental tensile quenching stresses, inhibiting fatigue crack initiation and propagation.</li>
+            <li><b>Elevated Corrosion Resistance:</b> Microstructural densification and reduced elemental segregation enhance surface passivity and resistance to aggressive industrial media.</li>
+          </ol>
+
+          <div class="callout">
+            <b>Wuxing Valve Cryogenic Engineering &amp; Material Support:</b> For severe-service cryogenic valves (-196°C liquid nitrogen service), high-pressure throttling trim, and dimensionally critical valve internals, Wuxing Valve enforces strict alloy selection, sub-zero stabilization protocols, and cryogenic helium/nitrogen seat leakage testing. Contact our engineering team for tailored industrial valve solutions.
+            <div class="btnrow">
+              <a class="btn primary" href="../../index.html?lang=en#contact">Contact Wuxing Valve Engineering</a>
+              <a class="btn" href="../blog.html?lang=en">Back to News</a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="footer">
+        © Wuxing Valve · <a href="../blog.html?lang=en">Back to News</a>
+      </div>
+    </div>
+  </main>
+
+  <script>
+  document.addEventListener('DOMContentLoaded', () => {
+    // 1. Image Carousel Script
+    const wrapper = document.getElementById('sliderWrapper');
+    const dotsContainer = document.getElementById('sliderDots');
+    const prevBtn = document.querySelector('.slider-btn.prev');
+    const nextBtn = document.querySelector('.slider-btn.next');
+    
+    const config = window.SLIDER_CONFIG || [];
+    if (config.length > 0) {
+      wrapper.innerHTML = config.map((img, index) => {
+        const priorityAttr = index === 0 ? 'loading="eager" fetchpriority="high"' : 'loading="lazy"';
+        return `
+          <div class="slide">
+            <img src="${img.filename}" alt="${img.alt}" title="${img.title}" ${priorityAttr} onerror="this.style.background='#1e293b'">
+          </div>
+        `;
+      }).join('');
+
+      dotsContainer.innerHTML = ''; 
+      config.forEach((_, index) => {
+        const dot = document.createElement('span');
+        dot.classList.add('dot');
+        if (index === 0) dot.classList.add('active');
+        dot.addEventListener('click', () => {
+          currentIndex = index;
+          updateSlider();
+          startAutoPlay();
+        });
+        dotsContainer.appendChild(dot);
+      });
+
+      const slides = document.querySelectorAll('.slide');
+      const dots = document.querySelectorAll('.dot');
+      let currentIndex = 0;
+      let timer = null;
+      const duration = 4000;
+
+      function updateSlider() {
+        wrapper.style.transform = `translateX(-${currentIndex * 100}%)`;
+        dots.forEach((dot, i) => {
+          dot.classList.toggle('active', i === currentIndex);
+        });
+      }
+
+      function nextSlide() {
+        currentIndex = (currentIndex + 1) % slides.length;
+        updateSlider();
+      }
+
+      function prevSlide() {
+        currentIndex = (currentIndex - 1 + slides.length) % slides.length;
+        updateSlider();
+      }
+
+      function startAutoPlay() {
+        stopAutoPlay();
+        timer = setInterval(nextSlide, duration);
+      }
+
+      function stopAutoPlay() {
+        if (timer) clearInterval(timer);
+      }
+
+      nextBtn.addEventListener('click', () => { nextSlide(); startAutoPlay(); });
+      prevBtn.addEventListener('click', () => { prevSlide(); startAutoPlay(); });
+      startAutoPlay();
+    }
+
+    // 2. Fullscreen Image Lightbox Logic
+    wrapper.addEventListener('click', (e) => {
+      if (e.target.tagName === 'IMG') {
+        let overlay = document.getElementById('globalImgOverlay');
+        if (!overlay) {
+          overlay = document.createElement('div');
+          overlay.id = 'globalImgOverlay';
+          overlay.className = 'img-overlay';
+          overlay.innerHTML = '<img src="" alt="Zoomed View">';
+          overlay.addEventListener('click', () => overlay.classList.remove('active'));
+          document.body.appendChild(overlay);
+        }
+        overlay.querySelector('img').src = e.target.src;
+        overlay.classList.add('active');
+      }
+    });
+
+    // 3. YouTube Video Box Draggable Interaction (Desktop Only)
+    const ytBox = document.getElementById('ytFloatBox');
+    const ytBar = document.getElementById('ytDragBar');
+    let isYtDragging = false;
+    let startX, startY, initialLeft, initialTop;
+
+    if (ytBar && ytBox) {
+      ytBar.addEventListener('mousedown', (e) => {
+        if (window.innerWidth <= 768) return; // Disable dragging on mobile
+        isYtDragging = true;
+        startX = e.clientX;
+        startY = e.clientY;
+        const rect = ytBox.getBoundingClientRect();
+        initialLeft = rect.left;
+        initialTop = rect.top;
+
+        ytBox.style.right = 'auto';
+        ytBox.style.bottom = 'auto';
+        ytBox.style.left = initialLeft + 'px';
+        ytBox.style.top = initialTop + 'px';
+
+        document.addEventListener('mousemove', onYtDrag);
+        document.addEventListener('mouseup', stopYtDrag);
+      });
+    }
+
+    function onYtDrag(e) {
+      if (!isYtDragging) return;
+      const dx = e.clientX - startX;
+      const dy = e.clientY - startY;
+      ytBox.style.left = (initialLeft + dx) + 'px';
+      ytBox.style.top = (initialTop + dy) + 'px';
+    }
+
+    function stopYtDrag() {
+      isYtDragging = false;
+      document.removeEventListener('mousemove', onYtDrag);
+      document.removeEventListener('mouseup', stopYtDrag);
+    }
+  });
+  </script>
+</body>
+</html>
