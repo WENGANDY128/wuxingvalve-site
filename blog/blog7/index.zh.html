@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width,initial-scale=1" />
 
   <title>阀门常用材料化学成分查询表 | 五星阀门</title>
-  <meta name="description" content="阀门常用材料化学成分查询表（wt%），涵盖碳钢与低温碳钢、铬钼合金钢及奥氏体与双相不锈钢常用牌号成分参数查询。" />
+  <meta name="description" content="阀门常用材料化学成分查询表（wt%），涵盖碳钢与低温碳钢、铬钼合金钢及奥氏体/超级奥氏体与双相不锈钢常用牌号成分参数查询。" />
   <meta property="og:title" content="阀门常用材料化学成分查询表" />
   <meta property="og:description" content="阀门常用材料化学成分查询表（wt%），方便选型、审图、报价与参数核对。" />
   <meta property="og:image" content="1.jpg" />
@@ -33,7 +33,6 @@
     a{color:inherit;text-decoration:none}
     .container{max-width:var(--max);margin:0 auto;padding:0 18px;}
 
-    /* 保留原有顶部标题栏风格与功能 */
     .top{
       position:sticky;top:0;z-index:20;
       background:rgba(255,255,255,.86);
@@ -51,21 +50,19 @@
     .nav a{padding:8px 10px;border-radius:999px;color:var(--muted);font-weight:700;font-size:14px;}
     .nav a:hover{background:#f1f5f9;color:var(--text)}
     .lang{display:flex;gap:6px;border:1px solid var(--line);border-radius:999px;padding:4px;background:#fff}
-    .lang button,.lang a{
+    .lang button{
       border:0;background:transparent;cursor:pointer;
       padding:6px 10px;border-radius:999px;font-weight:800;font-size:12px;color:var(--muted);
       display:inline-flex;align-items:center;justify-content:center;
     }
-    .lang button.active,.lang a.active{background:var(--primary);color:#fff}
+    .lang button.active{background:var(--primary);color:#fff}
 
-    /* 主卡片容器 */
     .hero{padding:22px 0 36px}
     .card{
       background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
       box-shadow:0 10px 30px rgba(2,6,23,.08);overflow:hidden;
     }
 
-    /* 图片展示栏（保留原有外观与点击放大） */
     .img-showcase{
       position:relative;width:100%;aspect-ratio:2 / 1;
       overflow:hidden;background:#0f172a;user-select:none;
@@ -74,16 +71,13 @@
       width:100%;height:100%;object-fit:cover;display:block;cursor:zoom-in;
     }
 
-    /* 文章标题框 */
     .head{padding:18px 20px 14px;border-bottom:1px solid var(--line);}
     h1{margin:0;font-size:26px;letter-spacing:-.02em;line-height:1.25;}
     @media (max-width:640px){h1{font-size:21px;}}
 
-    /* 表格与移动端适配区 */
     .table-wrap{padding:16px 20px 22px;}
     @media (max-width:640px){.table-wrap{padding:14px 14px 18px;}}
 
-    /* 电脑端表格 */
     .desktop-table-box{
       width:100%;overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:#fff;
     }
@@ -109,7 +103,6 @@
     table.comp-table th:last-child,table.comp-table td:last-child{border-right:0;}
     table.comp-table tbody tr:hover{background:#f8fafc;}
 
-    /* 移动端查询方式：分类切换 + 牌号快速定位 + 清晰参数明细 */
     .mobile-view{display:none;}
     @media (max-width:768px){
       .desktop-table-box{display:none;}
@@ -160,7 +153,6 @@
       font-size:12px;color:#475569;line-height:1.5;border-top:1px dashed #e5e7eb;padding-top:7px;
     }
 
-    /* 图片放大遮罩 */
     .img-overlay{
       position:fixed;top:0;left:0;width:100%;height:100%;
       background:rgba(15,23,42,.9);z-index:9999;
@@ -205,20 +197,16 @@
     <div class="container">
       <div class="card">
 
-        <!-- 图片展示栏（首图供 blog.html 拉取及页面展示） -->
         <div class="img-showcase" id="imgShowcase">
           <img id="coverImg" src="1.jpg" alt="阀门常用材料化学成分查询表" title="点击放大查看" onerror="this.style.background='#1e293b'">
         </div>
 
-        <!-- 文章标题框（h1 供 blog.html 拉取及页面展示） -->
         <div class="head">
           <h1 id="pageTitle">阀门常用材料化学成分查询表</h1>
         </div>
 
-        <!-- 表格内容区 -->
         <div class="table-wrap">
 
-          <!-- 电脑端直接呈现完整表格 -->
           <div class="desktop-table-box">
             <table class="comp-table" id="desktopTable">
               <thead>
@@ -228,11 +216,10 @@
             </table>
           </div>
 
-          <!-- 移动端最方便查询的分类筛选 + 搜索 + 参数明细视图 -->
           <div class="mobile-view">
             <div class="m-controls">
               <div class="m-tabs" id="mobileTabs"></div>
-              <input type="search" class="m-search" id="mobileSearch" placeholder="搜索牌号、类别或元素（如 WCB、F22、2205、Mo）">
+              <input type="search" class="m-search" id="mobileSearch" placeholder="搜索牌号、类别或元素（如 WCB、CF3M、1.4466、904L）">
             </div>
             <div class="m-list" id="mobileList"></div>
           </div>
@@ -256,7 +243,12 @@
       {"材质大类":"奥氏体与双相不锈钢","catEn":"Austenitic & Duplex Stainless","牌号 / 标准":"ASTM A351 CF8","类别":"奥氏体铸钢（类304）","typeEn":"Austenitic Casting (304 type)","C":"≤0.08","Mn":"≤1.50","Si":"≤2.00","P (max)":"—","S (max)":"—","Cr":"~18.0–21.0","Mo":"≤0.50","Ni":"~8.0–11.0","N / 其他":"—","备注":"通用耐蚀铸钢","noteEn":"General corrosion-resistant casting"},
       {"材质大类":"奥氏体与双相不锈钢","catEn":"Austenitic & Duplex Stainless","牌号 / 标准":"ASTM A182 F304 / F304L","类别":"奥氏体锻钢","typeEn":"Austenitic Forging","C":"≤0.08 / ≤0.035","Mn":"≤2.00","Si":"≤1.00","P (max)":"—","S (max)":"—","Cr":"~18.0–20.0","Mo":"—","Ni":"~8.0–11.0 (F304)","N / 其他":"—","备注":"F304L 低碳抗晶间腐蚀","noteEn":"F304L low carbon for intergranular corrosion resistance"},
       {"材质大类":"奥氏体与双相不锈钢","catEn":"Austenitic & Duplex Stainless","牌号 / 标准":"ASTM A351 CF8M","类别":"奥氏体铸钢（类316）","typeEn":"Austenitic Casting (316 type)","C":"≤0.08","Mn":"≤1.50","Si":"≤1.50","P (max)":"—","S (max)":"—","Cr":"~18.0–21.0","Mo":"~2.0–3.0","Ni":"~9.0–12.0","N / 其他":"—","备注":"含钼，耐氯化物腐蚀更好","noteEn":"Mo-bearing, better chloride corrosion resistance"},
+      {"材质大类":"奥氏体与双相不锈钢","catEn":"Austenitic & Duplex Stainless","牌号 / 标准":"ASTM A351 CF3M","类别":"奥氏体铸钢（类316L）","typeEn":"Austenitic Casting (316L type)","C":"≤0.03","Mn":"≤1.50","Si":"≤1.50","P (max)":"0.040","S (max)":"0.040","Cr":"~17.0–21.0","Mo":"~2.0–3.0","Ni":"~9.0–13.0","N / 其他":"—","备注":"低碳含钼铸钢，抗晶间腐蚀","noteEn":"Low-carbon Mo-bearing casting for intergranular corrosion resistance"},
       {"材质大类":"奥氏体与双相不锈钢","catEn":"Austenitic & Duplex Stainless","牌号 / 标准":"ASTM A182 F316 / F316L","类别":"奥氏体锻钢","typeEn":"Austenitic Forging","C":"≤0.08 / ≤0.035","Mn":"≤2.00","Si":"≤1.00","P (max)":"—","S (max)":"—","Cr":"~16.0–18.0","Mo":"~2.0–3.0","Ni":"~10.0–14.0 (F316)","N / 其他":"—","备注":"常见耐蚀阀体/阀件锻材","noteEn":"Common forged material for corrosion-resistant bodies/trim"},
+      {"材质大类":"奥氏体与双相不锈钢","catEn":"Austenitic & Duplex Stainless","牌号 / 标准":"1.4466 / UNS S31050","类别":"超级奥氏体不锈钢","typeEn":"Super Austenitic Stainless","C":"≤0.025","Mn":"≤2.00","Si":"≤0.75","P (max)":"0.030","S (max)":"0.015","Cr":"~24.0–26.0","Mo":"~2.0–2.5","Ni":"~21.0–23.0","N / 其他":"N ~0.10–0.16","备注":"高铬镍氮超级奥氏体，耐苛刻腐蚀","noteEn":"High Cr-Ni-N super austenitic for severe corrosive service"},
+      {"材质大类":"奥氏体与双相不锈钢","catEn":"Austenitic & Duplex Stainless","牌号 / 标准":"904L / UNS N08904 (1.4539)","类别":"超级奥氏体不锈钢","typeEn":"Super Austenitic Stainless","C":"≤0.020","Mn":"≤2.00","Si":"≤0.70","P (max)":"0.030","S (max)":"0.015","Cr":"~19.0–23.0","Mo":"~4.0–5.0","Ni":"~24.0–26.0","N / 其他":"Cu ~1.0–2.0","备注":"高镍钼含铜，耐酸及含氯介质","noteEn":"High Ni-Mo with Cu for acid and chloride service"},
+      {"材质大类":"奥氏体与双相不锈钢","catEn":"Austenitic & Duplex Stainless","牌号 / 标准":"254 SMO / UNS S31254 (1.4547)","类别":"超级奥氏体不锈钢","typeEn":"Super Austenitic Stainless","C":"≤0.020","Mn":"≤1.00","Si":"≤0.80","P (max)":"0.030","S (max)":"0.010","Cr":"~19.5–20.5","Mo":"~6.0–7.0","Ni":"~17.5–18.5","N / 其他":"N ~0.18–0.22，Cu ~0.5–1.0","备注":"高钼氮超级奥氏体，耐点蚀/缝隙腐蚀","noteEn":"High Mo-N super austenitic for pitting/crevice resistance"},
+      {"材质大类":"奥氏体与双相不锈钢","catEn":"Austenitic & Duplex Stainless","牌号 / 标准":"654 SMO / UNS S32654","类别":"超级奥氏体不锈钢","typeEn":"Super Austenitic Stainless","C":"≤0.020","Mn":"~2.0–4.0","Si":"≤0.50","P (max)":"0.030","S (max)":"0.005","Cr":"~24.0–25.0","Mo":"~7.0–8.0","Ni":"~21.0–23.0","N / 其他":"N ~0.45–0.55，Cu ~0.3–0.6","备注":"超高钼氮耐蚀，适用严苛高氯/酸工况","noteEn":"Ultra-high Mo-N for severe high-chloride/acid service"},
       {"材质大类":"奥氏体与双相不锈钢","catEn":"Austenitic & Duplex Stainless","牌号 / 标准":"2205 / F51 / F60 (S31803/S32205)","类别":"双相不锈钢","typeEn":"Duplex Stainless Steel","C":"≤0.03","Mn":"≤2.00","Si":"≤1.00","P (max)":"—","S (max)":"—","Cr":"~21.0–23.0","Mo":"~2.5–3.5","Ni":"~4.5–6.5","N / 其他":"N ~0.08–0.20（F60 氮控更严）","备注":"高强耐应力腐蚀","noteEn":"High strength and stress corrosion resistance"},
       {"材质大类":"奥氏体与双相不锈钢","catEn":"Austenitic & Duplex Stainless","牌号 / 标准":"2507 / F53 (UNS S32750)","类别":"超级双相钢","typeEn":"Super Duplex Stainless Steel","C":"≤0.03","Mn":"≤1.20","Si":"≤0.80","P (max)":"—","S (max)":"—","Cr":"~24.0–26.0","Mo":"~3.0–5.0","Ni":"~6.0–8.0","N / 其他":"N ~0.24–0.32","备注":"高 PREN 耐点蚀/缝隙腐蚀","noteEn":"High PREN for pitting and crevice corrosion resistance"}
     ];
@@ -268,7 +260,7 @@
         title: "阀门常用材料化学成分查询表",
         headers: ["材质大类","牌号 / 标准","类别","C","Mn","Si","P (max)","S (max)","Cr","Mo","Ni","N / 其他","备注"],
         allTab: "全部",
-        searchPlaceholder: "搜索牌号、类别或元素（如 WCB、F22、2205、Mo）",
+        searchPlaceholder: "搜索牌号、类别或元素（如 WCB、CF3M、1.4466、904L）",
         otherLabel: "N / 其他",
         noteLabel: "备注"
       },
@@ -278,13 +270,11 @@
         title: "Chemical Composition Lookup for Common Valve Materials",
         headers: ["Material Group","Grade / Standard","Type","C","Mn","Si","P (max)","S (max)","Cr","Mo","Ni","N / Others","Notes"],
         allTab: "All",
-        searchPlaceholder: "Search grade, type, or element (e.g. WCB, F22, 2205, Mo)",
+        searchPlaceholder: "Search grade, type, or element (e.g. WCB, CF3M, 1.4466, 904L)",
         otherLabel: "N / Others",
         noteLabel: "Notes"
       }
     };
-
-    const COLUMNS = ["材质大类","牌号 / 标准","类别","C","Mn","Si","P (max)","S (max)","Cr","Mo","Ni","N / 其他","备注"];
 
     let currentLang = (new URLSearchParams(location.search).get("lang") || "zh").toLowerCase() === "en" ? "en" : "zh";
     let selectedGroup = "ALL";
@@ -447,7 +437,6 @@
       renderMobileView();
     });
 
-    // 图片点击放大
     const coverImg = document.getElementById("coverImg");
     coverImg.addEventListener("click", () => {
       let overlay = document.getElementById("globalImgOverlay");
