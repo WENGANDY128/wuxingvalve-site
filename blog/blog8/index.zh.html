@@ -62,6 +62,16 @@
     .m-cell{background:#f8fafc;border:1px solid #eef2f6;border-radius:8px;padding:6px 8px;font-size:12px;}
     .m-cell b{display:block;color:var(--muted);font-size:10.5px;margin-bottom:2px;}
     .m-note{font-size:12px;color:#475569;border-top:1px dashed #e5e7eb;padding-top:7px;}
+  
+    .img-showcase{position:relative;width:100%;aspect-ratio:2 / 1;overflow:hidden;background:#0f172a;user-select:none;}
+    .img-showcase img{width:100%;height:100%;object-fit:cover;display:block;cursor:zoom-in;}
+    .gallery-strip{display:flex;gap:10px;padding:12px 20px 0;flex-wrap:wrap;align-items:center;}
+    .gallery-thumb{display:inline-flex;align-items:center;gap:8px;padding:4px 10px 4px 4px;border:1px solid var(--line);border-radius:12px;background:#fff;cursor:pointer;font-size:12.5px;font-weight:700;color:var(--text);}
+    .gallery-thumb.active{border-color:var(--primary);box-shadow:0 0 0 2px var(--primary-weak);}
+    .gallery-thumb img{width:54px;height:36px;object-fit:cover;border-radius:8px;display:block;}
+    .img-overlay{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(15,23,42,.9);z-index:9999;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .25s ease;cursor:zoom-out;}
+    .img-overlay.active{opacity:1;pointer-events:auto;}
+    .img-overlay img{max-width:92%;max-height:92%;object-fit:contain;border-radius:8px;}
   </style>
 </head>
 <body>
@@ -90,6 +100,21 @@
   <main class="hero">
     <div class="container">
       <div class="card">
+        
+        <div class="img-showcase" id="imgShowcase">
+          <img id="coverImg" src="cover.jpg" alt="阀门常用材料各国牌号对照表封面" title="点击放大查看" onerror="this.style.background='#1e293b'">
+        </div>
+        <div class="gallery-strip" id="galleryStrip" aria-label="图集切换">
+          <button type="button" class="gallery-thumb active" data-src="cover.jpg" id="thumbCover">
+            <img src="cover.jpg" alt="cover.jpg" onerror="this.style.display='none'">
+            <span id="labelCover">封面 (cover.jpg)</span>
+          </button>
+          <button type="button" class="gallery-thumb" data-src="1.jpg" id="thumb1">
+            <img src="1.jpg" alt="1.jpg" onerror="this.style.display='none'">
+            <span id="label1">附图 1 (1.jpg)</span>
+          </button>
+        </div>
+
         <div class="head">
           <h1 id="pageTitle">阀门常用材料各国牌号对照表（含俄标参考）</h1>
           <div class="legend">
@@ -173,6 +198,46 @@
     document.querySelectorAll(".mode-tab").forEach(b=>b.onclick=()=>{mode=b.dataset.mode;document.querySelectorAll(".mode-tab").forEach(x=>x.classList.toggle("active",x.dataset.mode===mode));render();});
     document.getElementById("searchInput").oninput = e => {kw=e.target.value;render();};
     render();
+
+    const MEDIA_LABELS = {
+      zh: { cover: "封面 (cover.jpg)", img1: "附图 1 (1.jpg)" },
+      en: { cover: "Cover (cover.jpg)", img1: "Figure 1 (1.jpg)" }
+    };
+    let activeImgSrc = "cover.jpg";
+    function syncMediaUI(){
+      const ml = MEDIA_LABELS[lang] || MEDIA_LABELS.zh;
+      const lc = document.getElementById("labelCover");
+      const l1 = document.getElementById("label1");
+      if(lc) lc.textContent = ml.cover;
+      if(l1) l1.textContent = ml.img1;
+      document.querySelectorAll(".gallery-thumb").forEach(btn => {
+        btn.classList.toggle("active", btn.dataset.src === activeImgSrc);
+      });
+    }
+    const coverImg = document.getElementById("coverImg");
+    document.querySelectorAll(".gallery-thumb").forEach(btn => {
+      btn.addEventListener("click", () => {
+        activeImgSrc = btn.dataset.src;
+        coverImg.src = activeImgSrc;
+        syncMediaUI();
+      });
+    });
+    coverImg.addEventListener("click", () => {
+      let overlay = document.getElementById("globalImgOverlay");
+      if(!overlay){
+        overlay = document.createElement("div");
+        overlay.id = "globalImgOverlay";
+        overlay.className = "img-overlay";
+        overlay.innerHTML = '<img src="" alt="Zoomed View">';
+        overlay.addEventListener("click", () => overlay.classList.remove("active"));
+        document.body.appendChild(overlay);
+      }
+      overlay.querySelector("img").src = activeImgSrc;
+      overlay.classList.add("active");
+    });
+    const origRender = render;
+    render = function(){ origRender(); syncMediaUI(); };
+    syncMediaUI();
   </script>
 </body>
 </html>
