@@ -72,13 +72,17 @@
     .img-overlay{position:fixed;top:0;left:0;width:100%;height:100%;background:rgba(15,23,42,.9);z-index:9999;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transition:opacity .25s ease;cursor:zoom-out;}
     .img-overlay.active{opacity:1;pointer-events:auto;}
     .img-overlay img{max-width:92%;max-height:92%;object-fit:contain;border-radius:8px;}
+
+    .brand-logo{height:28px;width:auto;display:block}
+    @media (max-width:520px){.brand-text{display:none}.brand-logo{height:30px}}
   </style>
 </head>
 <body>
   <div class="top">
     <div class="container">
       <div class="row">
-        <a class="brand" href="../../index.html?lang=zh">
+        <a class="brand" id="brandHome" href="../../index.html?lang=zh" aria-label="Wuxing Valve">
+          <img src="../../assets/logo.png" alt="Wuxing Valve" class="brand-logo" onerror="this.style.display='none'">
           <div class="brand-text">
             <span class="title-main">Wuxing Valve</span>
             <span class="title-sub" id="brandSub">工业阀门 · 外贸供应</span>
