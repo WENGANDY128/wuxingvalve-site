@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>阀门常用材料各国牌号对照表 | 五星阀门</title>
+  <style>
+    :root{--bg:#ffffff;--text:#0f172a;--muted:#64748b;--line:#e5e7eb;--card:#ffffff;--primary:#2563eb;--primary-weak:rgba(37,99,235,.10);--ok-bg:#dcfce7;--ok-fg:#166534;--ref-bg:#fef9c3;--ref-fg:#854d0e;--none-bg:#f1f5f9;--none-fg:#64748b;--radius:18px;--max:1180px;}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:ui-sans-serif,system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,"PingFang SC","Microsoft YaHei",sans-serif;color:var(--text);background:linear-gradient(180deg,#f8fafc 0%,#ffffff 35%);}
+    a{color:inherit;text-decoration:none}
+    .container{max-width:var(--max);margin:0 auto;padding:0 18px;}
+    .top{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.88);backdrop-filter:saturate(160%) blur(10px);border-bottom:1px solid var(--line);}
+    .top .row{display:flex;align-items:center;gap:12px;padding:12px 0;flex-wrap:wrap}
+    .brand{display:flex;align-items:center;gap:10px;font-weight:850}
+    .brand-text{display:flex;flex-direction:column;line-height:1.1}
+    .brand-text .title-main{font-size:16px;color:var(--text)}
+    .brand-text .title-sub{font-size:12px;color:var(--muted);font-weight:500;margin-top:2px}
+    .nav{display:flex;gap:10px;flex-wrap:wrap;margin-left:auto}
+    .nav a{padding:8px 10px;border-radius:999px;color:var(--muted);font-weight:700;font-size:14px;}
+    .nav a:hover{background:#f1f5f9;color:var(--text)}
+    .lang{display:flex;gap:6px;border:1px solid var(--line);border-radius:999px;padding:4px;background:#fff}
+    .lang button{border:0;background:transparent;cursor:pointer;padding:6px 10px;border-radius:999px;font-weight:800;font-size:12px;color:var(--muted);}
+    .lang button.active{background:var(--primary);color:#fff}
+    .hero{padding:22px 0 40px}
+    .card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);box-shadow:0 10px 30px rgba(2,6,23,.08);overflow:hidden;}
+    .head{padding:18px 20px 14px;border-bottom:1px solid var(--line);display:flex;flex-direction:column;gap:8px;}
+    h1{margin:0;font-size:25px;letter-spacing:-.02em;line-height:1.25;}
+    .legend{display:flex;gap:12px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);align-items:center;}
+    .badge{display:inline-block;padding:2px 8px;border-radius:999px;font-weight:700;font-size:11.5px;}
+    .b-exact{background:var(--ok-bg);color:var(--ok-fg);}
+    .b-ref{background:var(--ref-bg);color:var(--ref-fg);}
+    .b-none{background:var(--none-bg);color:var(--none-fg);}
+    .toolbar{display:flex;gap:10px;flex-wrap:wrap;padding:14px 20px 0;align-items:center;}
+    .mode-tabs{display:flex;gap:8px;}
+    .mode-tab{border:1px solid var(--line);background:#fff;color:var(--muted);padding:7px 14px;border-radius:999px;font-size:13px;font-weight:750;cursor:pointer;}
+    .mode-tab.active{background:var(--primary);color:#fff;border-color:transparent;}
+    .search-box{flex:1;min-width:220px;padding:8px 12px;border:1px solid var(--line);border-radius:10px;font-size:13.5px;}
+    .table-wrap{padding:14px 20px 22px;}
+    .desktop-table-box{width:100%;overflow-x:auto;border:1px solid var(--line);border-radius:12px;background:#fff;}
+    table.comp-table{width:100%;border-collapse:collapse;font-size:13px;text-align:center;min-width:1040px;}
+    table.comp-table th{background:#f8fafc;color:var(--text);font-weight:800;padding:10px 8px;border-bottom:1px solid var(--line);border-right:1px solid #eef2f6;white-space:nowrap;}
+    table.comp-table td{padding:9px 8px;border-bottom:1px solid #eef2f6;border-right:1px solid #f1f5f9;vertical-align:middle;}
+    table.comp-table td.grade-col{font-weight:750;text-align:left;padding-left:12px;background:#fcfdff;white-space:nowrap;}
+    table.comp-table td.left-col{text-align:left;color:#334155;}
+    table.comp-table tbody tr:hover{background:#f8fafc;}
+    .mobile-view{display:none;}
+    @media (max-width:768px){
+      .desktop-table-box{display:none;}
+      .mobile-view{display:block;}
+      .table-wrap,.toolbar,.head{padding-left:14px;padding-right:14px;}
+    }
+    .m-tabs{display:flex;gap:8px;overflow-x:auto;padding-bottom:8px;scrollbar-width:none;}
+    .m-tab{flex:0 0 auto;border:1px solid var(--line);background:#fff;color:var(--muted);padding:7px 12px;border-radius:999px;font-size:12.5px;font-weight:750;cursor:pointer;}
+    .m-tab.active{background:var(--primary);color:#fff;border-color:transparent;}
+    .m-list{display:flex;flex-direction:column;gap:10px;}
+    .m-item{border:1px solid var(--line);border-radius:12px;padding:12px;background:#fff;}
+    .m-item-top{display:flex;justify-content:space-between;align-items:baseline;gap:8px;margin-bottom:8px;}
+    .m-grade{font-size:15px;font-weight:850;}
+    .m-type{font-size:11.5px;font-weight:700;color:var(--primary);background:var(--primary-weak);padding:3px 8px;border-radius:999px;}
+    .m-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:6px;margin-bottom:8px;}
+    .m-cell{background:#f8fafc;border:1px solid #eef2f6;border-radius:8px;padding:6px 8px;font-size:12px;}
+    .m-cell b{display:block;color:var(--muted);font-size:10.5px;margin-bottom:2px;}
+    .m-note{font-size:12px;color:#475569;border-top:1px dashed #e5e7eb;padding-top:7px;}
+  </style>
+</head>
+<body>
+  <div class="top">
+    <div class="container">
+      <div class="row">
+        <a class="brand" href="../../index.html?lang=zh">
+          <div class="brand-text">
+            <span class="title-main">Wuxing Valve</span>
+            <span class="title-sub" id="brandSub">工业阀门 · 外贸供应</span>
+          </div>
+        </a>
+        <div class="nav">
+          <a href="../../index.html?lang=zh" id="navHome">首页</a>
+          <a href="../../index.html?lang=zh#filters" id="navProducts">产品</a>
+          <a href="../../index.html?lang=zh#certificates" id="navCert">证书</a>
+          <a href="../../index.html?lang=zh#contact" id="navContact">联系我们</a>
+        </div>
+        <div class="lang">
+          <button type="button" class="active" data-lang="zh">ZH</button>
+          <button type="button" data-lang="en">EN</button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <main class="hero">
+    <div class="container">
+      <div class="card">
+        <div class="head">
+          <h1 id="pageTitle">阀门常用材料各国牌号对照表（含俄标参考）</h1>
+          <div class="legend">
+            <span id="discText">注：跨国对照为工程选型参考，非强制等同替代，须以 MTC（EN 10204 3.1/3.2）与图纸为准。</span>
+            <span class="badge b-exact" id="legExact">高置信/相近对应</span>
+            <span class="badge b-ref" id="legRef">工程参考/近似</span>
+            <span class="badge b-none" id="legNone">无常规对应/按协议</span>
+          </div>
+        </div>
+        <div class="toolbar">
+          <div class="mode-tabs">
+            <button type="button" class="mode-tab active" data-mode="xref" id="tabXref">各国牌号对照</button>
+            <button type="button" class="mode-tab" data-mode="chem" id="tabChem">原化学成分 (wt%)</button>
+          </div>
+          <input type="search" class="search-box" id="searchInput" placeholder="搜索牌号、GB、ASTM、EN、JIS、GOST 或元素...">
+        </div>
+        <div class="table-wrap">
+          <div class="desktop-table-box">
+            <table class="comp-table">
+              <thead><tr id="headRow"></tr></thead>
+              <tbody id="bodyRows"></tbody>
+            </table>
+          </div>
+          <div class="mobile-view">
+            <div class="m-tabs" id="mobileTabs"></div>
+            <div class="m-list" id="mobileList"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script>
+    const ROWS = [{"id": 1, "cat_zh": "碳钢与低温碳钢", "cat_en": "Carbon & Low-Temp Steel", "type_zh": "碳钢铸件", "type_en": "Carbon Steel Casting", "source_grade": "ASTM A216 WCB", "gb": "ZG230-450", "gb_conf": "exact", "astm": "A216 WCB", "astm_conf": "exact", "en": "GP240GH (1.0619)", "en_conf": "ref", "jis": "SCPH2", "jis_conf": "ref", "gost": "20L / 25L (参考)", "gost_conf": "ref", "note_zh": "常规阀门铸钢主力牌号；俄标为工程近似参考", "note_en": "Standard carbon steel casting; GOST is engineering reference", "chem": {"C": "≤0.30", "Mn": "≤1.00", "Si": "≤0.60", "P": "0.035", "S": "0.035", "Cr": "≤0.50", "Mo": "≤0.20", "Ni": "≤0.50", "other": "—"}}, {"id": 2, "cat_zh": "碳钢与低温碳钢", "cat_en": "Carbon & Low-Temp Steel", "type_zh": "高强碳钢铸件", "type_en": "High-Strength Carbon Steel Casting", "source_grade": "ASTM A216 WCC", "gb": "ZG270-500", "gb_conf": "ref", "astm": "A216 WCC", "astm_conf": "exact", "en": "GP280GH (1.0625)", "en_conf": "ref", "jis": "—", "jis_conf": "none", "gost": "— (参考 25L)", "gost_conf": "ref", "note_zh": "强度高于 WCB；JIS 常规无直接对应", "note_en": "Higher strength than WCB; no direct JIS equivalent", "chem": {"C": "≤0.25", "Mn": "≤1.20", "Si": "≤0.60", "P": "0.035", "S": "0.035", "Cr": "≤0.50", "Mo": "≤0.20", "Ni": "≤0.50", "other": "—"}}, {"id": 3, "cat_zh": "碳钢与低温碳钢", "cat_en": "Carbon & Low-Temp Steel", "type_zh": "碳钢锻件", "type_en": "Carbon Steel Forging", "source_grade": "ASTM A105", "gb": "25 / A105", "gb_conf": "ref", "astm": "A105", "astm_conf": "exact", "en": "P245GH / C22.8 (1.0460)", "en_conf": "ref", "jis": "SFVC2A", "jis_conf": "ref", "gost": "St20 / 20 (参考)", "gost_conf": "ref", "note_zh": "锻造阀体、法兰、阀盖常用；需核对冲击与CE要求", "note_en": "Common forged body/flange/bonnet; verify impact & CE", "chem": {"C": "≤0.35", "Mn": "~0.60–1.05", "Si": "≤0.35", "P": "0.035", "S": "0.040", "Cr": "≤0.30", "Mo": "≤0.12", "Ni": "≤0.40", "other": "—"}}, {"id": 4, "cat_zh": "碳钢与低温碳钢", "cat_en": "Carbon & Low-Temp Steel", "type_zh": "低温碳钢铸件", "type_en": "Low-Temp Carbon Steel Casting", "source_grade": "ASTM A352 LCB", "gb": "低温铸钢(按协议)", "gb_conf": "ref", "astm": "A352 LCB", "astm_conf": "exact", "en": "G20Mn5 / GP240GH LT", "en_conf": "ref", "jis": "SCPL1", "jis_conf": "ref", "gost": "20GL / 09G2S (参考)", "gost_conf": "ref", "note_zh": "低温冲击韧性考核；严寒工况需核对低温试验温度", "note_en": "Impact tested; verify sub-zero test temperature", "chem": {"C": "≤0.30", "Mn": "≤1.00", "Si": "≤0.60", "P": "0.040", "S": "0.045", "Cr": "≤0.50", "Mo": "≤0.20", "Ni": "≤0.50", "other": "—"}}, {"id": 5, "cat_zh": "铬钼合金钢", "cat_en": "Cr-Mo Alloy Steel", "type_zh": "合金钢锻件", "type_en": "Alloy Steel Forging", "source_grade": "ASTM A182 F11", "gb": "15CrMo (近)", "gb_conf": "ref", "astm": "A182 F11", "astm_conf": "exact", "en": "13CrMo4-5 (1.7335)", "en_conf": "ref", "jis": "SFVAF11", "jis_conf": "exact", "gost": "15KhM (参考)", "gost_conf": "ref", "note_zh": "1.25Cr-0.5Mo，常配铸件 WC6", "note_en": "1.25Cr-0.5Mo, typically paired with WC6 casting", "chem": {"C": "~0.10–0.20", "Mn": "~0.30–0.80", "Si": "~0.50–1.00", "P": "—", "S": "—", "Cr": "~1.00–1.50", "Mo": "~0.44–0.65", "Ni": "—", "other": "—"}}, {"id": 6, "cat_zh": "铬钼合金钢", "cat_en": "Cr-Mo Alloy Steel", "type_zh": "合金钢铸件", "type_en": "Alloy Steel Casting", "source_grade": "ASTM A217 WC6", "gb": "ZG15Cr1Mo1V (近)", "gb_conf": "ref", "astm": "A217 WC6", "astm_conf": "exact", "en": "G17CrMo5-5 (1.7357)", "en_conf": "ref", "jis": "SCPH21", "jis_conf": "exact", "gost": "15KhMFL (参考)", "gost_conf": "ref", "note_zh": "1.25Cr-0.5Mo，常见中高温工况", "note_en": "1.25Cr-0.5Mo for medium-high temp service", "chem": {"C": "≤0.20", "Mn": "~0.50–0.80", "Si": "≤0.60", "P": "—", "S": "—", "Cr": "~1.00–1.50", "Mo": "~0.45–0.65", "Ni": "—", "other": "—"}}, {"id": 7, "cat_zh": "铬钼合金钢", "cat_en": "Cr-Mo Alloy Steel", "type_zh": "合金钢锻件", "type_en": "Alloy Steel Forging", "source_grade": "ASTM A182 F22", "gb": "12Cr2Mo1", "gb_conf": "ref", "astm": "A182 F22", "astm_conf": "exact", "en": "10CrMo9-10 (1.7380)", "en_conf": "ref", "jis": "SFVAF22", "jis_conf": "exact", "gost": "10Kh2M (参考)", "gost_conf": "ref", "note_zh": "2.25Cr-1Mo，常配铸件 WC9", "note_en": "2.25Cr-1Mo, typically paired with WC9 casting", "chem": {"C": "~0.05–0.15", "Mn": "~0.30–0.60", "Si": "≤0.50", "P": "—", "S": "—", "Cr": "~2.00–2.50", "Mo": "~0.87–1.13", "Ni": "—", "other": "—"}}, {"id": 8, "cat_zh": "铬钼合金钢", "cat_en": "Cr-Mo Alloy Steel", "type_zh": "合金钢铸件", "type_en": "Alloy Steel Casting", "source_grade": "ASTM A217 WC9", "gb": "ZG20CrMoV (近)", "gb_conf": "ref", "astm": "A217 WC9", "astm_conf": "exact", "en": "G17CrMo9-10 (1.7379)", "en_conf": "ref", "jis": "SCPH32 (近)", "jis_conf": "ref", "gost": "20KhMFL (参考)", "gost_conf": "ref", "note_zh": "2.25Cr-1Mo，更高温度工况", "note_en": "2.25Cr-1Mo for higher temperature service", "chem": {"C": "~0.05–0.18", "Mn": "~0.40–0.70", "Si": "≤0.60", "P": "—", "S": "—", "Cr": "~2.00–2.75", "Mo": "~0.90–1.20", "Ni": "—", "other": "—"}}, {"id": 9, "cat_zh": "铬钼合金钢", "cat_en": "Cr-Mo Alloy Steel", "type_zh": "合金钢铸件", "type_en": "Alloy Steel Casting", "source_grade": "ASTM A217 C5", "gb": "ZG5CrMo", "gb_conf": "ref", "astm": "A217 C5", "astm_conf": "exact", "en": "GX15CrMo5 (1.7365)", "en_conf": "ref", "jis": "SCPH61", "jis_conf": "exact", "gost": "20Kh5MFL (参考)", "gost_conf": "ref", "note_zh": "5Cr-0.5Mo 高温合金铸钢", "note_en": "5Cr-0.5Mo high-temperature alloy steel casting", "chem": {"C": "≤0.20", "Mn": "~0.40–0.70", "Si": "≤0.75", "P": "—", "S": "—", "Cr": "~4.00–6.50", "Mo": "~0.45–0.65", "Ni": "—", "other": "—"}}, {"id": 10, "cat_zh": "奥氏体与双相不锈钢", "cat_en": "Austenitic & Duplex Stainless", "type_zh": "奥氏体铸钢（类304）", "type_en": "Austenitic Casting (304 type)", "source_grade": "ASTM A351 CF8", "gb": "ZG06Cr19Ni10", "gb_conf": "exact", "astm": "A351 CF8", "astm_conf": "exact", "en": "GX5CrNi19-10 (1.4308)", "en_conf": "exact", "jis": "SCS13 / SCS13A", "jis_conf": "exact", "gost": "08Kh18N10L (参考)", "gost_conf": "ref", "note_zh": "通用耐蚀铸钢", "note_en": "General corrosion-resistant casting", "chem": {"C": "≤0.08", "Mn": "≤1.50", "Si": "≤2.00", "P": "—", "S": "—", "Cr": "~18.0–21.0", "Mo": "≤0.50", "Ni": "~8.0–11.0", "other": "—"}}, {"id": 11, "cat_zh": "奥氏体与双相不锈钢", "cat_en": "Austenitic & Duplex Stainless", "type_zh": "奥氏体锻钢", "type_en": "Austenitic Forging", "source_grade": "ASTM A182 F304", "gb": "06Cr19Ni10", "gb_conf": "exact", "astm": "A182 F304", "astm_conf": "exact", "en": "X5CrNi18-10 (1.4301)", "en_conf": "exact", "jis": "SUS304", "jis_conf": "exact", "gost": "08Kh18N10", "gost_conf": "exact", "note_zh": "已从原合并行拆分，避免与 F304L 混淆", "note_en": "Split from merged row to avoid F304L confusion", "chem": {"C": "≤0.08", "Mn": "≤2.00", "Si": "≤1.00", "P": "—", "S": "—", "Cr": "~18.0–20.0", "Mo": "—", "Ni": "~8.0–11.0", "other": "—"}}, {"id": 12, "cat_zh": "奥氏体与双相不锈钢", "cat_en": "Austenitic & Duplex Stainless", "type_zh": "超低碳奥氏体锻钢", "type_en": "Low-C Austenitic Forging", "source_grade": "ASTM A182 F304L", "gb": "022Cr19Ni10", "gb_conf": "exact", "astm": "A182 F304L", "astm_conf": "exact", "en": "X2CrNi18-9 (1.4307)", "en_conf": "exact", "jis": "SUS304L", "jis_conf": "exact", "gost": "03Kh18N11", "gost_conf": "exact", "note_zh": "已从原合并行拆分；低碳抗晶间腐蚀", "note_en": "Split from merged row; low C for IGC resistance", "chem": {"C": "≤0.035", "Mn": "≤2.00", "Si": "≤1.00", "P": "—", "S": "—", "Cr": "~18.0–20.0", "Mo": "—", "Ni": "~8.0–12.0", "other": "—"}}, {"id": 13, "cat_zh": "奥氏体与双相不锈钢", "cat_en": "Austenitic & Duplex Stainless", "type_zh": "奥氏体铸钢（类316）", "type_en": "Austenitic Casting (316 type)", "source_grade": "ASTM A351 CF8M", "gb": "ZG06Cr17Ni12Mo2", "gb_conf": "exact", "astm": "A351 CF8M", "astm_conf": "exact", "en": "GX5CrNiMo19-11-2 (1.4408)", "en_conf": "exact", "jis": "SCS14 / SCS16A", "jis_conf": "exact", "gost": "10Kh17N13M2TL (参考)", "gost_conf": "ref", "note_zh": "含钼，耐氯化物腐蚀更好", "note_en": "Mo-bearing, better chloride corrosion resistance", "chem": {"C": "≤0.08", "Mn": "≤1.50", "Si": "≤1.50", "P": "—", "S": "—", "Cr": "~18.0–21.0", "Mo": "~2.0–3.0", "Ni": "~9.0–12.0", "other": "—"}}, {"id": 14, "cat_zh": "奥氏体与双相不锈钢", "cat_en": "Austenitic & Duplex Stainless", "type_zh": "奥氏体铸钢（类316L）", "type_en": "Austenitic Casting (316L type)", "source_grade": "ASTM A351 CF3M", "gb": "ZG022Cr17Ni12Mo2", "gb_conf": "exact", "astm": "A351 CF3M", "astm_conf": "exact", "en": "GX2CrNiMo19-11-2 (1.4409)", "en_conf": "exact", "jis": "SCS16", "jis_conf": "exact", "gost": "03Kh17N14M3L (参考)", "gost_conf": "ref", "note_zh": "低碳含钼铸钢，抗晶间腐蚀", "note_en": "Low-C Mo-bearing casting for IGC resistance", "chem": {"C": "≤0.03", "Mn": "≤1.50", "Si": "≤1.50", "P": "0.040", "S": "0.040", "Cr": "~17.0–21.0", "Mo": "~2.0–3.0", "Ni": "~9.0–13.0", "other": "—"}}, {"id": 15, "cat_zh": "奥氏体与双相不锈钢", "cat_en": "Austenitic & Duplex Stainless", "type_zh": "奥氏体锻钢", "type_en": "Austenitic Forging", "source_grade": "ASTM A182 F316", "gb": "06Cr17Ni12Mo2", "gb_conf": "exact", "astm": "A182 F316", "astm_conf": "exact", "en": "X5CrNiMo17-12-2 (1.4401)", "en_conf": "exact", "jis": "SUS316", "jis_conf": "exact", "gost": "08Kh17N13M2T (参考)", "gost_conf": "ref", "note_zh": "已从原合并行拆分，避免与 F316L 混淆", "note_en": "Split from merged row to avoid F316L confusion", "chem": {"C": "≤0.08", "Mn": "≤2.00", "Si": "≤1.00", "P": "—", "S": "—", "Cr": "~16.0–18.0", "Mo": "~2.0–3.0", "Ni": "~10.0–14.0", "other": "—"}}, {"id": 16, "cat_zh": "奥氏体与双相不锈钢", "cat_en": "Austenitic & Duplex Stainless", "type_zh": "超低碳奥氏体锻钢", "type_en": "Low-C Austenitic Forging", "source_grade": "ASTM A182 F316L", "gb": "022Cr17Ni12Mo2", "gb_conf": "exact", "astm": "A182 F316L", "astm_conf": "exact", "en": "X2CrNiMo17-12-2 (1.4404)", "en_conf": "exact", "jis": "SUS316L", "jis_conf": "exact", "gost": "03Kh17N14M3", "gost_conf": "exact", "note_zh": "已从原合并行拆分；严苛耐蚀焊接件", "note_en": "Split from merged row; severe corrosion weldments", "chem": {"C": "≤0.035", "Mn": "≤2.00", "Si": "≤1.00", "P": "—", "S": "—", "Cr": "~16.0–18.0", "Mo": "~2.0–3.0", "Ni": "~10.0–14.0", "other": "—"}}, {"id": 17, "cat_zh": "奥氏体与双相不锈钢", "cat_en": "Austenitic & Duplex Stainless", "type_zh": "超级奥氏体不锈钢", "type_en": "Super Austenitic Stainless", "source_grade": "1.4466 / UNS S31050", "gb": "022Cr25Ni22Mo2N (参考)", "gb_conf": "ref", "astm": "UNS S31050", "astm_conf": "exact", "en": "X1CrNiMoN25-22-2 (1.4466)", "en_conf": "exact", "jis": "— (参考 SUS310MoLN)", "jis_conf": "ref", "gost": "— (按协议)", "gost_conf": "none", "note_zh": "高铬镍氮超级奥氏体，耐苛刻腐蚀", "note_en": "High Cr-Ni-N super austenitic for severe service", "chem": {"C": "≤0.025", "Mn": "≤2.00", "Si": "≤0.75", "P": "0.030", "S": "0.015", "Cr": "~24.0–26.0", "Mo": "~2.0–2.5", "Ni": "~21.0–23.0", "other": "N ~0.10–0.16"}}, {"id": 18, "cat_zh": "奥氏体与双相不锈钢", "cat_en": "Austenitic & Duplex Stainless", "type_zh": "超级奥氏体不锈钢", "type_en": "Super Austenitic Stainless", "source_grade": "904L / UNS N08904", "gb": "015Cr19Ni26Mo5Cu2", "gb_conf": "exact", "astm": "UNS N08904 / B625", "astm_conf": "exact", "en": "X1NiCrMoCu25-20-5 (1.4539)", "en_conf": "exact", "jis": "SUS890L", "jis_conf": "exact", "gost": "06KhN28MDT (参考)", "gost_conf": "ref", "note_zh": "高镍钼含铜，耐酸及含氯介质", "note_en": "High Ni-Mo with Cu for acid & chloride media", "chem": {"C": "≤0.020", "Mn": "≤2.00", "Si": "≤0.70", "P": "0.030", "S": "0.015", "Cr": "~19.0–23.0", "Mo": "~4.0–5.0", "Ni": "~24.0–26.0", "other": "Cu ~1.0–2.0"}}, {"id": 19, "cat_zh": "奥氏体与双相不锈钢", "cat_en": "Austenitic & Duplex Stainless", "type_zh": "超级奥氏体不锈钢", "type_en": "Super Austenitic Stainless", "source_grade": "254 SMO / UNS S31254", "gb": "015Cr20Ni18Mo6CuN (近)", "gb_conf": "ref", "astm": "UNS S31254 / F44", "astm_conf": "exact", "en": "X1CrNiMoCuN20-18-7 (1.4547)", "en_conf": "exact", "jis": "— (按协议)", "jis_conf": "none", "gost": "— (按协议)", "gost_conf": "none", "note_zh": "高钼氮超级奥氏体，耐点蚀/缝隙腐蚀", "note_en": "High Mo-N super austenitic for pitting/crevice", "chem": {"C": "≤0.020", "Mn": "≤1.00", "Si": "≤0.80", "P": "0.030", "S": "0.010", "Cr": "~19.5–20.5", "Mo": "~6.0–7.0", "Ni": "~17.5–18.5", "other": "N ~0.18–0.22, Cu ~0.5–1.0"}}, {"id": 20, "cat_zh": "奥氏体与双相不锈钢", "cat_en": "Austenitic & Duplex Stainless", "type_zh": "超级奥氏体不锈钢", "type_en": "Super Austenitic Stainless", "source_grade": "654 SMO / UNS S32654", "gb": "— (按协议)", "gb_conf": "none", "astm": "UNS S32654", "astm_conf": "exact", "en": "X1CrNiMoN24-22-7-3 (1.4652)", "en_conf": "ref", "jis": "— (按协议)", "jis_conf": "none", "gost": "— (按协议)", "gost_conf": "none", "note_zh": "超高钼氮耐蚀，适用严苛高氯/酸工况", "note_en": "Ultra-high Mo-N for severe chloride/acid", "chem": {"C": "≤0.020", "Mn": "~2.0–4.0", "Si": "≤0.50", "P": "0.030", "S": "0.005", "Cr": "~24.0–25.0", "Mo": "~7.0–8.0", "Ni": "~21.0–23.0", "other": "N ~0.45–0.55, Cu ~0.3–0.6"}}, {"id": 21, "cat_zh": "奥氏体与双相不锈钢", "cat_en": "Austenitic & Duplex Stainless", "type_zh": "双相不锈钢（UNS S31803）", "type_en": "Duplex Stainless (S31803)", "source_grade": "2205 / A182 F51", "gb": "022Cr22Ni5Mo3N", "gb_conf": "exact", "astm": "A182 F51 / S31803", "astm_conf": "exact", "en": "X2CrNiMoN22-5-3 (1.4462)", "en_conf": "exact", "jis": "SUS329J3L", "jis_conf": "exact", "gost": "08Kh22N6T (参考)", "gost_conf": "ref", "note_zh": "已从原合并行拆分；高强耐应力腐蚀", "note_en": "Split from merged row; high strength & SCC", "chem": {"C": "≤0.03", "Mn": "≤2.00", "Si": "≤1.00", "P": "—", "S": "—", "Cr": "~21.0–23.0", "Mo": "~2.5–3.5", "Ni": "~4.5–6.5", "other": "N ~0.08–0.20"}}, {"id": 22, "cat_zh": "奥氏体与双相不锈钢", "cat_en": "Austenitic & Duplex Stainless", "type_zh": "双相不锈钢（UNS S32205）", "type_en": "Duplex Stainless (S32205)", "source_grade": "2205 / A182 F60", "gb": "022Cr23Ni5Mo3N", "gb_conf": "ref", "astm": "A182 F60 / S32205", "astm_conf": "exact", "en": "X2CrNiMoN22-5-3 (1.4462)", "en_conf": "exact", "jis": "SUS329J3L", "jis_conf": "ref", "gost": "— (按协议)", "gost_conf": "none", "note_zh": "已从原合并行拆分；F60 氮控更严", "note_en": "Split from merged row; stricter N control on F60", "chem": {"C": "≤0.03", "Mn": "≤2.00", "Si": "≤1.00", "P": "—", "S": "—", "Cr": "~21.0–23.0", "Mo": "~2.5–3.5", "Ni": "~4.5–6.5", "other": "N ~0.14–0.20 (F60)"}}, {"id": 23, "cat_zh": "奥氏体与双相不锈钢", "cat_en": "Austenitic & Duplex Stainless", "type_zh": "超级双相钢", "type_en": "Super Duplex Stainless", "source_grade": "2507 / A182 F53 (S32750)", "gb": "022Cr25Ni7Mo4N", "gb_conf": "exact", "astm": "A182 F53 / S32750", "astm_conf": "exact", "en": "X2CrNiMoN25-7-4 (1.4410)", "en_conf": "exact", "jis": "— (参考 SUS327L1)", "jis_conf": "ref", "gost": "— (按协议)", "gost_conf": "none", "note_zh": "高 PREN 耐点蚀/缝隙腐蚀", "note_en": "High PREN for pitting & crevice resistance", "chem": {"C": "≤0.03", "Mn": "≤1.20", "Si": "≤0.80", "P": "—", "S": "—", "Cr": "~24.0–26.0", "Mo": "~3.0–5.0", "Ni": "~6.0–8.0", "other": "N ~0.24–0.32"}}];
+    const UI = {
+      zh: {brandSub:"工业阀门 · 外贸供应",nav:["首页","产品","证书","联系我们"],title:"阀门常用材料各国牌号对照表（含俄标参考）",disc:"注：跨国对照为工程选型参考，非强制等同替代，须以 MTC（EN 10204 3.1/3.2）与图纸为准。",legExact:"高置信/相近对应",legRef:"工程参考/近似",legNone:"无常规对应/按协议",tabXref:"各国牌号对照",tabChem:"原化学成分 (wt%)",search:"搜索牌号、GB、ASTM、EN、JIS、GOST 或元素...",all:"全部",xrefHeaders:["大类","原牌号","类别","中国 GB/T","美国 ASTM/ASME","德国/欧盟 DIN/EN","日本 JIS","俄标 GOST","备注"],chemHeaders:["大类","原牌号","类别","C","Mn","Si","P (max)","S (max)","Cr","Mo","Ni","N / 其他","备注"]},
+      en: {brandSub:"Industrial Valves • Export Supply",nav:["Home","Products","Certificates","Contact"],title:"Valve Material Cross-Reference Table (incl. GOST Reference)",disc:"Note: Cross-references are for engineering selection only, not mandatory equivalents; verify via MTC & drawings.",legExact:"High-Confidence / Close",legRef:"Engineering Ref / Approx.",legNone:"No Standard Match / Per Spec",tabXref:"Cross-Reference",tabChem:"Original Chemistry (wt%)",search:"Search grade, GB, ASTM, EN, JIS, GOST, or element...",all:"All",xrefHeaders:["Group","Source Grade","Type","China GB/T","US ASTM/ASME","EU/DE DIN/EN","Japan JIS","Russia GOST","Notes"],chemHeaders:["Group","Source Grade","Type","C","Mn","Si","P (max)","S (max)","Cr","Mo","Ni","N / Others","Notes"]}
+    };
+    let lang = "zh", mode = "xref", group = "ALL", kw = "";
+    function badgeClass(c){ return c==="exact"?"b-exact":(c==="ref"?"b-ref":"b-none"); }
+    function render(){
+      const t = UI[lang];
+      document.getElementById("brandSub").textContent = t.brandSub;
+      ["navHome","navProducts","navCert","navContact"].forEach((id,i)=>document.getElementById(id).textContent = t.nav[i]);
+      document.getElementById("pageTitle").textContent = t.title;
+      document.getElementById("discText").textContent = t.disc;
+      document.getElementById("legExact").textContent = t.legExact;
+      document.getElementById("legRef").textContent = t.legRef;
+      document.getElementById("legNone").textContent = t.legNone;
+      document.getElementById("tabXref").textContent = t.tabXref;
+      document.getElementById("tabChem").textContent = t.tabChem;
+      document.getElementById("searchInput").placeholder = t.search;
+      const groups = ["ALL", ...Array.from(new Set(ROWS.map(r=>r.cat_zh)))];
+      const tabsEl = document.getElementById("mobileTabs");
+      tabsEl.innerHTML = groups.map(g=>{
+        const sample = ROWS.find(r=>r.cat_zh===g);
+        const label = g==="ALL" ? t.all : (lang==="en"?sample.cat_en:sample.cat_zh);
+        return `<button type="button" class="m-tab${group===g?" active":""}" data-g="${g}">${label}</button>`;
+      }).join("");
+      tabsEl.querySelectorAll(".m-tab").forEach(b=>b.onclick=()=>{group=b.dataset.g;render();});
+      const q = kw.trim().toLowerCase();
+      const filtered = ROWS.filter(r=>{
+        if(group!=="ALL" && r.cat_zh!==group) return false;
+        if(!q) return true;
+        return JSON.stringify(r).toLowerCase().includes(q);
+      });
+      const headers = mode==="xref" ? t.xrefHeaders : t.chemHeaders;
+      document.getElementById("headRow").innerHTML = headers.map(h=>`<th>${h}</th>`).join("");
+      document.getElementById("bodyRows").innerHTML = filtered.map(r=>{
+        if(mode==="xref"){
+          return `<tr><td class="left-col">${lang==="en"?r.cat_en:r.cat_zh}</td><td class="grade-col">${r.source_grade}</td><td class="left-col">${lang==="en"?r.type_en:r.type_zh}</td><td><span class="badge ${badgeClass(r.gb_conf)}">${r.gb}</span></td><td><span class="badge ${badgeClass(r.astm_conf)}">${r.astm}</span></td><td><span class="badge ${badgeClass(r.en_conf)}">${r.en}</span></td><td><span class="badge ${badgeClass(r.jis_conf)}">${r.jis}</span></td><td><span class="badge ${badgeClass(r.gost_conf)}">${r.gost}</span></td><td class="left-col">${lang==="en"?r.note_en:r.note_zh}</td></tr>`;
+        }
+        const ch = r.chem;
+        return `<tr><td class="left-col">${lang==="en"?r.cat_en:r.cat_zh}</td><td class="grade-col">${r.source_grade}</td><td class="left-col">${lang==="en"?r.type_en:r.type_zh}</td><td>${ch.C}</td><td>${ch.Mn}</td><td>${ch.Si}</td><td>${ch.P}</td><td>${ch.S}</td><td>${ch.Cr}</td><td>${ch.Mo}</td><td>${ch.Ni}</td><td>${ch.other}</td><td class="left-col">${lang==="en"?r.note_en:r.note_zh}</td></tr>`;
+      }).join("");
+      document.getElementById("mobileList").innerHTML = filtered.map(r=>{
+        const cells = mode==="xref" ? [["GB/T",r.gb],["ASTM/ASME",r.astm],["DIN/EN",r.en],["JIS",r.jis],["GOST",r.gost]] : [["C",r.chem.C],["Mn",r.chem.Mn],["Si",r.chem.Si],["Cr",r.chem.Cr],["Mo",r.chem.Mo],["Ni",r.chem.Ni]];
+        return `<div class="m-item"><div class="m-item-top"><span class="m-grade">${r.source_grade}</span><span class="m-type">${lang==="en"?r.type_en:r.type_zh}</span></div><div class="m-grid">${cells.map(([k,v])=>`<div class="m-cell"><b>${k}</b>${v}</div>`).join("")}</div><div class="m-note">${lang==="en"?r.note_en:r.note_zh}</div></div>`;
+      }).join("");
+    }
+    document.querySelectorAll(".lang button").forEach(b=>b.onclick=()=>{lang=b.dataset.lang;document.querySelectorAll(".lang button").forEach(x=>x.classList.toggle("active",x.dataset.lang===lang));render();});
+    document.querySelectorAll(".mode-tab").forEach(b=>b.onclick=()=>{mode=b.dataset.mode;document.querySelectorAll(".mode-tab").forEach(x=>x.classList.toggle("active",x.dataset.mode===mode));render();});
+    document.getElementById("searchInput").oninput = e => {kw=e.target.value;render();};
+    render();
+  </script>
+</body>
+</html>
